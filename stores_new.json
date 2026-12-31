@@ -1,0 +1,4016 @@
+[
+    {
+        "city": "Бердичів",
+        "cod": "7694",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.89928,
+            28.60235
+        ],
+        "name": "м. Бердичів, вул. Шевченка, буд. 28",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Біла Церква",
+        "cod": "7507",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.79647987530058,
+            30.127947392656342
+        ],
+        "name": "м. Біла Церква, бул. Олександрійський, буд. 78",
+        "tel": "098-032-74-81",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.812491897299644,
+            30.087308877760147
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.8125605,30.0872713,21z/data=!4m6!3m5!1s0x40d3436785df907f:0x55a19125bae890de!8m2!3d49.8124829!4d30.0873079!16s%2Fg%2F11vdkky6km?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Біла Церква",
+        "cod": "7502",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.79647987530058,
+            30.127947392656342
+        ],
+        "name": "м. Біла Церква, ТЦ Гермес, вул. Ярослава Мудрого, буд. 40",
+        "tel": "099-519-43-83",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.797836288906296,
+            30.122203568275534
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.7978603,30.1222559,21z/data=!4m6!3m5!1s0x40d343bc9dbf64a9:0xebcffce6af33b6de!8m2!3d49.7978248!4d30.1222095!16s%2Fg%2F11l2cwx_r4?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Бориспіль",
+        "cod": "7498",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.34807106682996,
+            30.956790973474178
+        ],
+        "name": "м. Бориспіль, вул. Київський Шлях, буд. 47",
+        "tel": "066-917-06-37",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.35944583336003,
+            30.94221534535648
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3586861,30.9394727,14.25z/data=!4m6!3m5!1s0x40d4e90f17137d9b:0xfb9327ef4de0a866!8m2!3d50.3582474!4d30.9417256!16s%2Fg%2F11vb8bsd1b?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Бориспіль",
+        "cod": "7646",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.34807106682996,
+            30.956790973474178
+        ],
+        "name": "м. Бориспіль, вул. Київський Шлях, буд. 76-Є",
+        "tel": "098-455-55-13",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.34820192880256,
+            30.956139608556505
+        ],
+        "urlCoodinates": "https://www.google.com/maps/dir/?api=1&destination=50.348196,30.956142"
+    },
+    {
+        "city": "Бровари",
+        "cod": "7489",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.51189739037055,
+            30.797274503180176
+        ],
+        "name": "м. Бровари, вул. Київська, буд. 247",
+        "tel": "066-359-13-16",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.51854103604729,
+            30.784952968101948
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5178725,30.7850388,15z/data=!4m6!3m5!1s0x40d4d96ebd755d6d:0xd6ef10aff1ae677c!8m2!3d50.5178725!4d30.7850388!16s%2Fg%2F11vb8bchn6?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Бровари",
+        "cod": "7633",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.51189739037055,
+            30.797274503180176
+        ],
+        "name": "м. Бровари, ТЦ Рітейл Парк, вул. Москаленка Сергія, буд. 16",
+        "tel": "095-781-10-96",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.511085462088,
+            30.790895851509763
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.506112,30.8123596,14.75z/data=!4m10!1m2!2m1!1z0LHRgNC-0LLQsNGA0Lgg0LzQsNGB0YLRgNC10LfQvtC-!3m6!1s0x40d4d9b8ba211d21:0x456bc11ff5517090!8m2!3d50.5047455!4d30.8288415!15sCiHQsdGA0L7QstCw0YDQuCDQvNCw0YHRgtC10YDQt9C-0L4iA4gBAZIBCXBldF9zdG9yZeABAA!16s%2Fg%2F11zxcmfncf?entry=ttu&g_ep=EgoyMDI2MTAxOC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Бровари",
+        "cod": "6527",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.51189739037055,
+            30.797274503180176
+        ],
+        "name": "м. Бровари, ТЦ Термінал, вул. Київська, буд. 316/1",
+        "tel": "075-475-89-46",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.535036633655544,
+            30.797983362636096
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5182365,30.7526483,11z/data=!4m6!3m5!1s0x40d4d90b953eaefb:0x6e1bce0ecce7377!8m2!3d50.5259504!4d30.7965325!16s%2Fg%2F11fz26pj7g?entry=ttu"
+    },
+    {
+        "city": "Буча",
+        "cod": "7449",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.55347675345227,
+            30.21329159305481
+        ],
+        "name": "м. Буча, ТЦ Авенір Плаза, бул. Бірюкова Леоніда, буд. 2",
+        "tel": "075-198-14-12",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.54942985009627,
+            30.2002377134252
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.549331,30.2002699,17z/data=!3m1!4b1!4m6!3m5!1s0x472b3141a4c0afaf:0xef213cec527de3ba!8m2!3d50.549331!4d30.2002699!16s%2Fg%2F11pkjrkxvw?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Буча",
+        "cod": "7451",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.55347675345227,
+            30.21329159305481
+        ],
+        "name": "м. Буча, ТЦ Рітейл Парк, вул. Новий Шлях, буд. 52",
+        "tel": "099-708-31-25",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.548715496200415,
+            30.193176751205108
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5432973,30.1970005,14.17z/data=!4m6!3m5!1s0x472b31aa5e5fa75d:0x73ccc63605a6194a!8m2!3d50.5472154!4d30.1933347!16s%2Fg%2F11sm9w8cwg?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Вишгород",
+        "cod": "7472",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.58291478266035,
+            30.484992496471673
+        ],
+        "name": "м. Вишгород, вул. Шкільна, буд. 73А",
+        "tel": "097-648-21-92",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.58851969737436,
+            30.486592298237365
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5365087,30.4551441,11z/data=!4m6!3m5!1s0x40d4d35f06aa6fe1:0xb39270862c151dcc!8m2!3d50.5829034!4d30.4871198!16s%2Fg%2F11l2cx0j43?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Вишневе",
+        "cod": "7458",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.39166448339646,
+            30.377330592091578
+        ],
+        "name": "м. Вишневе, Новус, вул. Марії Примаченко, буд. 26/А",
+        "tel": "099-663-42-02",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.38135411040237,
+            30.38163216814959
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD+MasterZoo/@50.380711,30.381718,15z/data=!4m2!3m1!1s0x0:0x41a31910b2bdc275?sa=X&ved=2ahUKEwjhlpDymdyCAxXxVfEDHaUKAqkQ_BJ6BAhLEAA&hl=uk"
+    },
+    {
+        "city": "Вишневе",
+        "cod": "6139",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.39166448339646,
+            30.377330592091578
+        ],
+        "name": "м. Вишневе, Новус, вул. Святошинська, буд. 28А",
+        "tel": "099-091-92-56",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.39043962444813,
+            30.36898089999421
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3902994,30.3689809,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4ca2e16ab2da3:0xd91985f1234469ea!8m2!3d50.3902994!4d30.3689809!16s%2Fg%2F11c2nnrv_j?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Вінниця",
+        "cod": "6463",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.233166209084324,
+            28.467257437860162
+        ],
+        "name": "м. Вінниця, ТЦ Мегамолл, вул. 600-річчя, буд. 17",
+        "tel": "050-06-44-129",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.2278466531646,
+            28.427547686616244
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.227682,28.4275155,17z/data=!3m1!4b1!4m6!3m5!1s0x472d5c63f27c6cd3:0xbd47be685366d60b!8m2!3d49.227682!4d28.4275155!16s%2Fg%2F11g96gvqh_?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Вінниця",
+        "cod": "7444",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.233166209084324,
+            28.467257437860162
+        ],
+        "name": "м. Вінниця, ТЦ Прем'єр Тауер, пр. Космонавтів, буд. 49",
+        "tel": "066-320-76-26",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.22446032235259,
+            28.42072379999787
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.2243377,28.4207238,17z/data=!3m1!4b1!4m6!3m5!1s0x472d5d41d4bea66b:0x9ee77b19640296a9!8m2!3d49.2243377!4d28.4207238!16s%2Fg%2F11sfw0c6ww?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Вінниця",
+        "cod": "7379",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.233166209084324,
+            28.467257437860162
+        ],
+        "name": "м. Вінниця, ТЦ Скай Парк, вул. Миколи Оводова, буд. 51",
+        "tel": "075-178-04-75",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.23330931766382,
+            28.471467884529265
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.2331657,28.4715108,17z/data=!3m1!4b1!4m6!3m5!1s0x472d5b7d9e8e7c85:0x4c566db6fa4a02c5!8m2!3d49.2331657!4d28.4715108!16s%2Fg%2F11gsc2wxf_?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Вінниця",
+        "cod": "7515",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.233166209084324,
+            28.467257437860162
+        ],
+        "name": "м. Вінниця, ТЦ С-Молл, пр. Юності, буд. 18",
+        "tel": "099-698-00-76",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.22612523500246,
+            28.41148703197615
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.2270714,28.4107244,15z/data=!4m6!3m5!1s0x472d5dd43dc84d2f:0x85e662dd7bcad930!8m2!3d49.2270714!4d28.4107244!16s%2Fg%2F11l2cx26wq?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "7450",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, АТБ, бул. Слави, буд. 40",
+        "tel": "050-016-19-96",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.40763530318443,
+            35.048794057732295
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4074893,35.0487726,17z/data=!3m1!4b1!4m6!3m5!1s0x40dbfb0a2a36d05f:0x277420795447c6e5!8m2!3d48.4074893!4d35.0487726!16s%2Fg%2F11ptn8sz9q?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "7437",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, вул. Володимира Мономаха, буд. 7",
+        "tel": "050-010-27-06",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.46670136124739,
+            35.04511312887888
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4665413,35.0451024,17z/data=!3m1!4b1!4m6!3m5!1s0x40dbe3edc62a1ff9:0x27501706788296ed!8m2!3d48.4665413!4d35.0451024!16s%2Fg%2F11q332d6cg?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "7535",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, вул. Моніторна, буд. 2, н. п. 2",
+        "tel": "095-116-88-31",
+        "time": "9:00-20:00",
+        "coordinates": [
+            48.47884290351243,
+            34.90943498428087
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4783735,34.9094779,15z/data=!4m6!3m5!1s0x40dbe1b99cd4463f:0x3c7a4e62c0120979!8m2!3d48.4783735!4d34.9094779!16s%2Fg%2F11l2cw_89q?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "7545",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, вул. Набережна Заводська, 97-А",
+        "tel": "099-616-56-42",
+        "time": "9:00-20:00",
+        "coordinates": [
+            48.48637550268404,
+            34.924345763520044
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4857355,34.9241741,15z/data=!4m6!3m5!1s0x40dbe14dda4aeb91:0xa1545a493bafe2d3!8m2!3d48.4857355!4d34.9241741!16s%2Fg%2F11vf3czv2n?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "7438",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, вул. Олександра Поля, буд. 14",
+        "tel": "095-570-79-60",
+        "time": "9:00-20:00",
+        "coordinates": [
+            48.46190406182907,
+            35.02658924435059
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4617511,35.0265356,17z/data=!3m1!4b1!4m6!3m5!1s0x40dbe3a1f18ff921:0xca9cea0ade515a4f!8m2!3d48.4617511!4d35.0265356!16s%2Fg%2F11q8vgmmbl?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "7408",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, Неоплаза, вул. Марії Кюрі, буд. 5",
+        "tel": "095-781-13-63",
+        "time": "10:00-21:00",
+        "coordinates": [
+            48.438942960067024,
+            35.051964457725525
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/MasterZoo/@48.4388184,35.051943,17z/data=!3m1!4b1!4m6!3m5!1s0x40dbfccd2763488f:0x414ae72b389ac35f!8m2!3d48.4388184!4d35.051943!16s%2Fg%2F1ts3jr8q?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "7593",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, пр. Слобожанський, буд. 76а",
+        "tel": "095-071-77-80",
+        "time": "9:00-20:00",
+        "coordinates": [
+            48.51721953333786,
+            35.08011402509036
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.517198,35.080108,21z/data=!4m6!3m5!1s0x40d959f83ed7fc85:0x92a00d15b5c171bc!8m2!3d48.5172102!4d35.0801154!16s%2Fg%2F11vwzsz3mb?entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "3001",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, ТЦ Дафі, бул. Зоряний, буд. 1а",
+        "tel": "095-124-75-58",
+        "time": "10:00-21:00",
+        "coordinates": [
+            48.42577442945444,
+            35.0216941845042
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4256,35.0217371,17z/data=!3m1!4b1!4m6!3m5!1s0x40dbe35082faac3b:0x25cc9fd6ecc7c26!8m2!3d48.4256!4d35.0217371!16s%2Fg%2F1vgw_8d9?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Дніпро",
+        "cod": "7412",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.46426000198422,
+            35.05253838396948
+        ],
+        "name": "м. Дніпро, ТЦ Кодак, пр. Героїв, буд. 3",
+        "tel": "050-364-65-95",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.419589348384136,
+            35.06215473092206
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4194505,35.0620689,17z/data=!3m1!4b1!4m6!3m5!1s0x40dbfdcc60659db1:0xf609041d78316e13!8m2!3d48.4194505!4d35.0620689!16s%2Fg%2F11ft17_r1q?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Дрогобич",
+        "cod": "7525",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            49.357908934967156,
+            23.512883947030737
+        ],
+        "name": "м. Дрогобич, ТЦ Парк, вул. Володимира Великого, буд. 1-Р",
+        "tel": "075-263-58-11",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.35765138697348,
+            23.520356390189967
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.3576651,23.5204744,21z/data=!4m6!3m5!1s0x473a4f5184c4f19d:0xe1a026a4b7eed1c!8m2!3d49.3576426!4d23.5203567!16s%2Fg%2F11vb8bsqs3?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Дубляни",
+        "cod": "7648",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            49.896223,
+            24.084875
+        ],
+        "name": "м. Дубляни, вул. Коцюбинського, буд. 2",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Житомир",
+        "cod": "7514",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.261560868501675,
+            28.666771069371286
+        ],
+        "name": "м. Житомир, вул. І. Сльоти, буд. 49В",
+        "tel": "099-710-45-48",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.26069844416539,
+            28.700383011764426
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.2607552,28.7004769,21z/data=!4m6!3m5!1s0x472c63e8ecd3aa01:0x3ebc5e6563cd1b2a!8m2!3d50.2606933!4d28.700381!16s%2Fg%2F11vdkkly0g?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Житомир",
+        "cod": "7692",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.261560868501675,
+            28.666771069371286
+        ],
+        "name": "м. Житомир, вул. Леха Качинського, буд. 8",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Житомир",
+        "cod": "7494",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.261560868501675,
+            28.666771069371286
+        ],
+        "name": "м. Житомир, пров. Перший Винокурний, буд. 63",
+        "tel": "093-248-94-46",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.277689500774784,
+            28.637590542616678
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.2776764,28.6375624,21z/data=!4m6!3m5!1s0x472c652111c69b4f:0x3db67748d41de07f!8m2!3d50.2776809!4d28.6375859!16s%2Fg%2F11l2bzh4q0?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Житомир",
+        "cod": "4860",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.261560868501675,
+            28.666771069371286
+        ],
+        "name": "м. Житомир, ТЦ Глобал, вул. Київська, буд. 77",
+        "tel": "095-653-75-01",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.26629154356296,
+            28.685946188324166
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.2662725,28.6859931,21z/data=!4m6!3m5!1s0x472c64af92d437e1:0xd863c27d2f0c877f!8m2!3d50.2662864!4d28.6859482!16s%2Fg%2F1wj_s0kk?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Житомир",
+        "cod": "7424",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.261560868501675,
+            28.666771069371286
+        ],
+        "name": "м. Житомир, ТЦ Олді, вул. Грушевського, буд. 5",
+        "tel": "066-608-26-02",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.259975570205455,
+            28.658693733246082
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.2599964,28.6586716,21z/data=!4m6!3m5!1s0x472c6570678db7dd:0x6fb3fdd4652a4ce4!8m2!3d50.2599668!4d28.6586965!16s%2Fg%2F11mvxldt47?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Житомир",
+        "cod": "7499",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.261560868501675,
+            28.666771069371286
+        ],
+        "name": "м. Житомир, Фора, вул. Лятошинського, буд. 2",
+        "tel": "066-926-12-06",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.254330845122695,
+            28.665308730307004
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.2543113,28.6653,21z/data=!4m6!3m5!1s0x472c657102269dbf:0xb6880cb621b4f14f!8m2!3d50.254322!4d28.665308!16s%2Fg%2F11vb8bbqpd?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Запоріжжя",
+        "cod": "7556",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            47.83947692696813,
+            35.14034189197584
+        ],
+        "name": "м. Запоріжжя, вул. Петра Сагайдачного, буд. 7",
+        "tel": "095-089-44-46",
+        "time": "9:00-20:00",
+        "coordinates": [
+            47.88421419205463,
+            35.0730304000546
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@47.8842801,35.0730747,21z/data=!4m6!3m5!1s0x40dc65f85c509571:0x891ae7a795ad9c55!8m2!3d47.8842025!4d35.0730304!16s%2Fg%2F11vj3yr98p?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Івано-Франківськ",
+        "cod": "7470",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.920827512761896,
+            24.715533612053967
+        ],
+        "name": "м. Івано-Франківськ, вул. Івана Миколайчука, буд. 6",
+        "tel": "075-234-14-92",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.935581330362794,
+            24.747767200008653
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD+MasterZoo/@48.9350034,24.7477672,15z/data=!4m2!3m1!1s0x0:0x3467ff1f7b49e64d?sa=X&ved=2ahUKEwiAwrOUkM2BAxXTGhAIHdPIA5UQ_BJ6BAhEEAA&hl=uk&ved=2ahUKEwiAwrOUkM2BAxXTGhAIHdPIA5UQ_BJ6BAhNEAk"
+    },
+    {
+        "city": "Івано-Франківськ",
+        "cod": "7554",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.920827512761896,
+            24.715533612053967
+        ],
+        "name": "м. Івано-Франківськ, вул. Коновальця Євгена, буд. 88/1",
+        "tel": "066-689-98-12",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.912915073569025,
+            24.70970379998344
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.9124497,24.7097038,15z/data=!4m6!3m5!1s0x4730c1e6a3bee62b:0x7fc3d49a037d20ef!8m2!3d48.9124497!4d24.7097038!16s%2Fg%2F11l5_t1pxh?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Івано-Франківськ",
+        "cod": "7469",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.920827512761896,
+            24.715533612053967
+        ],
+        "name": "м. Івано-Франківськ, вул. Олександра Довженка, буд. 61",
+        "tel": "050-601-21-83",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.905681886402434,
+            24.6818833651942
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD+MasterZoo(%D0%9F%D1%80%D0%B0%D1%86%D1%8E%D1%94%D0%BC%D0%BE!)/@48.9053857,24.6811538,15z/data=!4m2!3m1!1s0x0:0xd3af4b0b2169fbcc?sa=X&ved=2ahUKEwi67Oj4j82BAxXxFBAIHbZJBDoQ_BJ6BAhLEAA&hl=uk&ved=2ahUKEwi67Oj4j82BAxXxFBAIHbZJBDoQ_BJ6BAhTEAk"
+    },
+    {
+        "city": "Івано-Франківськ",
+        "cod": "7483",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.920827512761896,
+            24.715533612053967
+        ],
+        "name": "м. Івано-Франківськ, вул. Пилипа Орлика, буд. 8",
+        "tel": "050-577-62-71",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.92250948091442,
+            24.704575679319742
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.9219032,24.7043611,15z/data=!4m6!3m5!1s0x4730c146849b23c5:0x96f8bf67ce558139!8m2!3d48.9219135!4d24.7049329!16s%2Fg%2F11l2cwk8yl?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Івано-Франківськ",
+        "cod": "7614",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.920827512761896,
+            24.715533612053967
+        ],
+        "name": "м. Івано-Франківськ, ЖК Юніон, вул. Степана Бандери, буд. 77Б",
+        "tel": "075-496-71-29",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.9074503174991,
+            24.71588711667564
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.9074085,24.7158872,545m/data=!3m2!1e3!4b1!4m6!3m5!1s0x4730c1bd477d29e7:0xde14470c1aceae88!8m2!3d48.9074085!4d24.7158872!16s%2Fg%2F11x_1kfsv2?entry=ttu&g_ep=EgoyMDI1MTAwOC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Івано-Франківськ",
+        "cod": "7628",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.920827512761896,
+            24.715533612053967
+        ],
+        "name": "м. Івано-Франківськ, ТЦ Велес, вул. Вовчинецька, 225а",
+        "tel": "050-445-08-83",
+        "time": "10:00-21:00",
+        "coordinates": [
+            48.941039818140446,
+            24.73780817832197
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.941032,24.737814,17z/data=!3m1!4b1!4m6!3m5!1s0x4730c16d9bbed14f:0xf0dba067f8213468!8m2!3d48.941032!4d24.737814!16s%2Fg%2F11n52p1q5c?entry=ttu&g_ep=EgoyMDI2MDMwMi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Ірпінь",
+        "cod": "7611",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.51943960843891,
+            30.23631016255645
+        ],
+        "name": "м. Ірпінь, ЖК Центральний, 2, вул. Університетська, буд. 3/4",
+        "tel": "075-689-24-56",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.50753604776805,
+            30.230893306958027
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5075281,30.2308955,17z/data=!3m1!4b1!4m6!3m5!1s0x472b338f0a239b49:0xfdb504a0d2cbb976!8m2!3d50.5075281!4d30.2308955!16s%2Fg%2F11xkx5_hyr?entry=ttu&g_ep=EgoyMDI1MDYzMC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Ірпінь",
+        "cod": "5990",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.51943960843891,
+            30.23631016255645
+        ],
+        "name": "м. Ірпінь, ТЦ Ірпінь Сіті, вул. Центральна, буд. 29",
+        "tel": "075-477-04-18",
+        "time": "09:00-21:00",
+        "coordinates": [
+            50.52087885801103,
+            30.244976504889543
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5203195,30.245234,15z/data=!4m6!3m5!1s0x472b33d295a3cd41:0xe32c889bf4d6ecf7!8m2!3d50.5203195!4d30.245234!16s%2Fg%2F11c5_6psxc?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Калуш",
+        "cod": "7574",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.04189825018153,
+            24.394432622711328
+        ],
+        "name": "м. Калуш, пр. Лесі Українки, буд. 66, корп. 1",
+        "tel": " 075-466-06-27",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.02848615602024,
+            24.360036111176182
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.0284956,24.3599449,21z/data=!4m6!3m5!1s0x4730a3fb8e1dd9f7:0x7c3c23478d0138f3!8m2!3d49.0284742!4d24.3600416!16s%2Fg%2F11vs88x55p?entry=ttu"
+    },
+    {
+        "city": "Кам'янець-Подільський",
+        "cod": "7643",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.697277045185466,
+            26.59134641717465
+        ],
+        "name": "м. Кам'янець-Подільський, ТЦ Сакура Парк, вул. Євгена Коновальця, буд. 5а",
+        "tel": "095-672-35-85",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.69997694877016,
+            26.567808198968716
+        ],
+        "urlCoodinates": "google.com/maps/search/Кам'янець-Подільський+мастерзооо/@48.6873482,26.5627391,13.75z?entry=ttu&g_ep=EgoyMDI2MTAxOC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Кам'янське",
+        "cod": "7573",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            48.52248522197466,
+            34.59487833080661
+        ],
+        "name": "м. Кам'янське, ТЦ Терра, бул. Будівельників, буд. 27А",
+        "tel": "050-042-53-68",
+        "time": "9:00-20:00",
+        "coordinates": [
+            48.60096675793893,
+            34.57471332502047
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.6009821,34.5746724,21z/data=!4m6!3m5!1s0x40dbd7cc310120d3:0xa51c7e4c721eeb3d!8m2!3d48.6009558!4d34.5747149!16s%2Fg%2F11y3365099?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "5713",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, бул. Лесі Українки, буд. 24",
+        "tel": "066-719-37-78",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.42927134324173,
+            30.536322229447734
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4292628,30.5363229,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cf0f9dc2f085:0x17e070db9c252b8c!8m2!3d50.4292628!4d30.5363229!16s%2Fg%2F11cnq4v5mn?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7620",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, бул. Лесі Українки, буд. 34",
+        "tel": "095-770-89-82",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.42250443092829,
+            30.543879802217266
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4226466,30.5431831,17.25z/data=!4m6!3m5!1s0x40d4cfdd0d95094f:0xd01360c86b465619!8m2!3d50.4224958!4d30.5438768!16s%2Fg%2F11ms50sx85?entry=ttu&g_ep=EgoyMDI1MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7414",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, бул. Русанівський, буд. 1",
+        "tel": "075-135-53-64",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.438651668627756,
+            30.592317141104516
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4386427,30.5923158,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cf7e7b39622d:0xd23306d7d30c1419!8m2!3d50.4386427!4d30.5923158!16s%2Fg%2F11jfcjt8lb?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7512",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Андрія Верхогляда, буд. 15",
+        "tel": "095-414-85-83",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.4087991299104,
+            30.54495521498604
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.408789,30.5449542,15z/data=!4m6!3m5!1s0x40d4cf6b37e90481:0xb4ff7db38145e9ec!8m2!3d50.408789!4d30.5449542!16s%2Fg%2F11vdkk8ff3?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7446",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Басейна, буд. 5-А",
+        "tel": "050-587-07-31",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.44143587197367,
+            30.522910060682587
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4414309,30.5229106,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cf6a6404c397:0x544341e3bd2f4247!8m2!3d50.4414309!4d30.5229106!16s%2Fg%2F11pklt7_z7?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7492",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Велика Васильківська, буд. 134",
+        "tel": "063-029-97-38",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.41468236045993,
+            30.524123207117583
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4146728,30.5241229,15z/data=!4m6!3m5!1s0x40d4cf4ca7ac285b:0x2479448550ca8063!8m2!3d50.4146728!4d30.5241229!16s%2Fg%2F11l2cx26wb?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "3018",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Велика Васильківська, буд. 49",
+        "tel": "063-066-03-25",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.43467382703894,
+            30.516475464397885
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4346607,30.5164749,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cf25a9ededdf:0x2f369f399a0cf359!8m2!3d50.4346607!4d30.5164749!16s%2Fg%2F11lpgd6v24?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7435",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Велика Житомирська, буд. 40",
+        "tel": "099-606-86-79",
+        "time": "09:00-21:00",
+        "coordinates": [
+            50.45534133854566,
+            30.507907440953325
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4553328,30.5079061,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cf6628d66819:0x2bf0e4baba5198fd!8m2!3d50.4553328!4d30.5079061!16s%2Fg%2F11q2qph765?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "5805",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Верхній Вал, буд. 10",
+        "tel": "050-553-67-96",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.46379595181743,
+            30.509353999999984
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/MasterZoo/@50.463784,30.509354,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4ce6bd04a635b:0x34fd59c63f3af0cc!8m2!3d50.463784!4d30.509354!16s%2Fg%2F11c425018m?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7594",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Драгоманова, буд. 2",
+        "tel": "050-296-24-66",
+        "time": "09:00-21:00",
+        "coordinates": [
+            50.41809117984441,
+            30.634161979961284
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4178668,30.6339995,17.75z/data=!4m6!3m5!1s0x40d4c5c809daaa35:0xd7aa0c6db944e362!8m2!3d50.4180869!4d30.6341606!16s%2Fg%2F11vy9jgvkd?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7561",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Здановської, буд. 50/2, прим. 1062",
+        "tel": "075-694-11-79",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.38596365105508,
+            30.464634188343254
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3859551,30.4646362,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c925735b6677:0x27922281c19a460a!8m2!3d50.3859551!4d30.4646362!16s%2Fg%2F11vqhqtdn1?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7560",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Золотоустівська, буд. 52, прим. 496",
+        "tel": "050-058-78-35",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.45398331960021,
+            30.48639312944775
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4539735,30.4863938,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cfd77303cc9b:0xffe04c50aacfad9a!8m2!3d50.4539735!4d30.4863938!16s%2Fg%2F11vjzt007x?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7605",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Княжий Затон, буд. 2/30",
+        "tel": "075-451-03-86",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.404627520605466,
+            30.629884881469863
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4045426,30.6285923,18z/data=!4m10!1m2!2m1!1z0LrQvdGP0LbQuNC5INC30LDRgtC-0L0g0JrQuNGX0LIg0LzQsNGB0YLQtdGA0LfQvtC-!3m6!1s0x40d4c5c4fe9ed3a3:0xea9a779fe760dfcf!8m2!3d50.4045803!4d30.6298691!15sCjPQutC90Y_QttC40Lkg0LfQsNGC0L7QvSDQmtC40ZfQsiDQvNCw0YHRgtC10YDQt9C-0L5aNSIz0LrQvdGP0LbQuNC5INC30LDRgtC-0L0g0LrQuNGX0LIg0LzQsNGB0YLQtdGA0LfQvtC-kgEJcGV0X3N0b3Jl4AEA!16s%2Fg%2F11x5v8bm3m?entry=ttu&g_ep=EgoyMDI1MDMzMC4wIKXMDSoJLDEwMjExNDU1SAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7578",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Малишка, буд. 4/1",
+        "tel": "066-618-31-29",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.4575159650529,
+            30.61368975889551
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.457507,30.6136911,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cfc0eb2dc311:0xd68f958d4bd0bf0!8m2!3d50.457507!4d30.6136911!16s%2Fg%2F11vtbmsk_6?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7510",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Михайла Максимовича, буд. 28Б",
+        "tel": "075-334-00-82",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.39266616870501,
+            30.474024709360364
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3926576,30.4740293,15z/data=!4m6!3m5!1s0x40d4c9036e675631:0x571cc26c101d66c4!8m2!3d50.3926576!4d30.4740293!16s%2Fg%2F11l2cx1532?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7600",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Мишуги, буд. 3в",
+        "tel": "066-873-11-30",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.39683533145757,
+            30.638687176686467
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3969565,30.6374474,17.21z/data=!4m6!3m5!1s0x40d4c5cf20538781:0xa74f2073612680c4!8m2!3d50.3968255!4d30.6386912!16s%2Fg%2F11w287sqvc?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7508",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Панаса Мирного, буд. 16/13",
+        "tel": "098-440-47-85",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.433550162781614,
+            30.540963934935586
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.432965,30.5411765,15z/data=!4m6!3m5!1s0x40d4cf08e67697bf:0x6a3ae232316b6f5a!8m2!3d50.4335429!4d30.5409665!16s%2Fg%2F11fy50gr5d?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7522",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Прорізна, буд. 22",
+        "tel": "066-285-76-36",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.44893889889395,
+            30.51575623991895
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4489307,30.5157582,15z/data=!4m6!3m5!1s0x40d4cf62e8a4d3bf:0x8366b34be75e2a18!8m2!3d50.4489307!4d30.5157582!16s%2Fg%2F11vb8bht16?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7519",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Ревуцького, буд. 40Б, прим. 1000",
+        "tel": "066-449-52-85",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.4039439556169,
+            30.649853623685534
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4039305,30.6498559,15z/data=!4m6!3m5!1s0x40d4c51b9b3fed83:0xdcf4c3ec04358ba8!8m2!3d50.4039305!4d30.6498559!16s%2Fg%2F11vb8bbytp?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7585",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Саксаганського, буд. 40/85",
+        "tel": "066-813-04-50",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.43610559621051,
+            30.509664299999997
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4361024,30.5096194,21z/data=!4m6!3m5!1s0x40d4cfe19c696a8f:0x99f6920cd3f6e680!8m2!3d50.4360962!4d30.5096643!16s%2Fg%2F11y3t_tzkf?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7429",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Самійла Кішки, буд. 10/1, прим. 714",
+        "tel": "095-322-91-70",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.38255618616822,
+            30.457811099999976
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3825502,30.4578111,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c902a7156f2b:0x5430ba0eda87eb40!8m2!3d50.3825502!4d30.4578111!16s%2Fg%2F11ll8_m1dy?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7428",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Січових Стрільців, буд. 77",
+        "tel": "095-512-91-14",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.456736392114486,
+            30.488496711656776
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.456727,30.4884947,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cf6b1f51ad71:0xb6a74f236bcbc506!8m2!3d50.456727!4d30.4884947!16s%2Fg%2F11n06qhcsx?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7419",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Софії Русової, буд. 3",
+        "tel": "095-768-62-40",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.38886567694883,
+            30.62588764283246
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3888577,30.6258912,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c5208abcec4d:0x3fadbc413c8bf51e!8m2!3d50.3888577!4d30.6258912!16s%2Fg%2F11jv3h1wtf?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7631",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Філатова, буд. 1/22",
+        "tel": "050-603-06-69",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.4176287147218,
+            30.530701243994564
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4176992,30.5310665,16.75z/data=!4m6!3m5!1s0x40d4cfdecdfa5285:0xf537fd7dd8fb53a!8m2!3d50.4176222!4d30.5307011!16s%2Fg%2F11yzw0qcb9?entry=ttu&g_ep=EgoyMDI2MDIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7566",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, вул. Щербаківського, буд. 56/7",
+        "tel": "095-142-42-69",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.47309219593405,
+            30.406183208580977
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4730811,30.4062335,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cd368ef31799:0xfd6b17d1fff4eef!8m2!3d50.4730811!4d30.4062335!16s%2Fg%2F11vm3mhpgr?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7530",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, Дніпровська Набережна, буд. 14, прим. 122",
+        "tel": "066-891-45-28",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.40175393043703,
+            30.614011317790983
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4474155,30.6025767,15z/data=!4m6!3m5!1s0x40d4cf294bf7ea6d:0x4df0a2f41d7dc353!8m2!3d50.4474155!4d30.6025767!16s%2Fg%2F11vdkkfkyh?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7616",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ЖК Зарічний, вул. Зарічна, буд. 1-В, прим. 233",
+        "tel": "075-691-61-32",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.395694567849404,
+            30.600559362352435
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3957244,30.5995975,459m/data=!3m1!1e3!4m6!3m5!1s0x40d4c5f6cb3aacf9:0xe4a7240586594eb8!8m2!3d50.3956489!4d30.600568!16s%2Fg%2F11mkrr1gz7?entry=ttu&g_ep=EgoyMDI1MTAyOC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7615",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ЖК Місто Квітів, вул. Тираспольська, буд. 58, прим. 875",
+        "tel": "099-871-61-57",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.48097563187948,
+            30.41239337080624
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4809432,30.4123876,528m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40d4cd658a4a0ebd:0xdfbc46df204059dd!8m2!3d50.4809432!4d30.4123876!16s%2Fg%2F11y0mnqj1h?entry=ttu&g_ep=EgoyMDI1MTAxMy4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7603",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ЖК Паркові озера, вул. Воскресенська, буд. 18",
+        "tel": "075-477-39-14",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.47031262531046,
+            30.60259888097991
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4707198,30.5967985,16.29z/data=!4m10!1m2!2m1!1z0LzQsNGB0YLQtdGA0LfQvtC-INC60LjRl9CyINCy0L7RgdC60YDQtdGB0LXQvdC60LA!3m6!1s0x40d4d1ccf1c39ccd:0x4fd77ced4272a39f!8m2!3d50.4702786!4d30.6025796!15sCjLQvNCw0YHRgtC10YDQt9C-0L4g0LrQuNGX0LIg0LLQvtGB0LrRgNC10YHQtdC90LrQsCIDiAEBWjQiMtC80LDRgdGC0LXRgNC30L7QviDQutC40ZfQsiDQstC-0YHQutGA0LXRgdC10L3QutCwkgEJcGV0X3N0b3Jl4AEA!16s%2Fg%2F11x0x3rlxv?entry=ttu&g_ep=EgoyMDI1MDIyNi4xIKXMDSoJLDEwMjExNDU1SAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7630",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ЖК Пори Року, вул. Мокра, буд. 20а",
+        "tel": "050-203-92-26",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.42972621038065,
+            30.486921600580967
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4296816,30.4869085,601m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40d4cfeb58605f77:0xbddec6641f8de225!8m2!3d50.4296816!4d30.4869085!16s%2Fg%2F11z4ytvny8?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7637",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ЖК Телескоп, вул. Драгоманова, буд. 10",
+        "tel": "099-031-13-23",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.41368714602936,
+            30.636130764911893
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4136791,30.6361378,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c5672899659f:0xb31736f9e19cdcc2!8m2!3d50.4136791!4d30.6361378!16s%2Fg%2F11jmbjlg4x?entry=ttu&g_ep=EgoyMDI2MDYyMy4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7613",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ЖК Файна Таун, вул. Салютна, буд. 2, корп. 7",
+        "tel": "066-725-45-17",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.471500582359006,
+            30.403882946022936
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4715484,30.4026627,770m/data=!3m1!1e3!4m6!3m5!1s0x40d4cd3ef6e336d3:0x4999a2a8c3ee25d3!8m2!3d50.471453!4d30.4039048!16s%2Fg%2F11yjrv4yky?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7601",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, Новус, вул. Гната Хоткевича, буд. 1-А",
+        "tel": "097-047-06-24",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.458812872389046,
+            30.63232631165676
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4578999,30.6305349,16.25z/data=!4m6!3m5!1s0x40d4db52333753fd:0x651fece1bc25d009!8m2!3d50.4588022!4d30.6323243!16s%2Fg%2F11w36s3b7x?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7521",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, Новус, вул. Євгена Сверстюка, буд. 4/1",
+        "tel": "095-845-03-96",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.44742547753545,
+            30.60257920053957
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD+MasterZoo/@50.4474155,30.6025767,15z/data=!4m6!3m5!1s0x40d4cf294bf7ea6d:0x4df0a2f41d7dc353!8m2!3d50.4474155!4d30.6025767!16s%2Fg%2F11vdkkfkyh?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7564",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, Новус, вул. Пулюя Івана, буд. 8-А",
+        "tel": "075-348-46-31",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.413896534990776,
+            30.4631417558731
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4138841,30.4631458,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c9960303d521:0x5705c12effe416c6!8m2!3d50.4138841!4d30.4631458!16s%2Fg%2F11vk7qpqmp?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7513",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, Новус, вул. Тальнівська, буд. 2",
+        "tel": "066-361-41-93",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.40940865071428,
+            30.62013584261203
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3615002,30.4688127,15z/data=!4m6!3m5!1s0x40d4c9e0afc39e01:0x148fe6644bfca638!8m2!3d50.3615002!4d30.4688127!16s%2Fg%2F11vb8bf1k6?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "6371",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, Новус, пр. Миколи Бажана, буд. 8",
+        "tel": "066-188-49-07",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.39394928051987,
+            30.611049960499784
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3939366,30.6110497,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c5c8276f7287:0xb3b2cdf59e3e51df!8m2!3d50.3939366!4d30.6110497!16s%2Fg%2F11d_9hpmlt?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7505",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, Новус, пр. Червоної Калини, буд. 85",
+        "tel": "050-824-66-65",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.52265939324176,
+            30.61774085229741
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5226518,30.6177375,15z/data=!4m6!3m5!1s0x40d4d133e1cc0ca3:0x7702127319dddd55!8m2!3d50.5226518!4d30.6177375!16s%2Fg%2F11l2cwn72q?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7461",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, пр. Берестейський, буд. 17",
+        "tel": "063-575-35-57",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.44946223318308,
+            30.47423694611949
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4487607,30.4735617,15z/data=!4m6!3m5!1s0x40d4cf7d6eefb289:0x1b0b360d25274b33!8m2!3d50.4494522!4d30.4742378!16s%2Fg%2F11vf3dsfdw?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7497",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, пр. Берестейський, буд. 67",
+        "tel": "095-765-47-04",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.45831377250156,
+            30.409789511656744
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4583031,30.4097875,15z/data=!4m6!3m5!1s0x40d4cd7d2e8617fb:0xfb86343a6ea47b76!8m2!3d50.4583031!4d30.4097875!16s%2Fg%2F11vdkkrw_f?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7447",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, пр. Володимира Івасюка, буд. 8, корп. 5, сек. 2А",
+        "tel": "075-443-49-22",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.49705888408917,
+            30.518717388439605
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4970495,30.5187194,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4d1673e0c2e69:0xfced3cac74bc525e!8m2!3d50.4970495!4d30.5187194!16s%2Fg%2F11pf69vsxv?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7548",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, пр. Європейського Союзу, буд. 41А",
+        "tel": "099-270-64-75",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.5022241051409,
+            30.427718761116132
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5022122,30.4277204,15z/data=!4m6!3m5!1s0x40d4cd84ecea0ea9:0xcdb7cb9ab64dd46c!8m2!3d50.5022122!4d30.4277204!16s%2Fg%2F11vf3dwz6g?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Лісники",
+        "cod": "7617",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.3041185,
+            30.5124825
+        ],
+        "name": "м. Київ, с. Лісники, вул. Родини Рубанів, буд. 174",
+        "tel": "099-021-36-38",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.29607501964473,
+            30.532544160382617
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.2960455,30.5325531,530m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40d4b947fa68dc33:0x70d9aa44f9033476!8m2!3d50.2960455!4d30.5325531!16s%2Fg%2F11yn_06x6z?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Петропавлівська Борщагівка",
+        "cod": "7579",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.43366041856692,
+            30.328768288718233
+        ],
+        "name": "м. Київ, с. Петропавлівська Борщагівка, вул. Львівська, буд.1-А",
+        "tel": "050-043-32-45",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.433757196612504,
+            30.319694716403976
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4327424,30.3225473,15.5z/data=!4m6!3m5!1s0x40d4cbaae878a3db:0x3aa18b1798383d5c!8m2!3d50.4333359!4d30.3196715!16s%2Fg%2F11vt4s19cs?entry=ttu"
+    },
+    {
+        "city": "Софіївська Борщагівка",
+        "cod": "7391",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.4017944511263,
+            30.3239068727413
+        ],
+        "name": "м. Київ, с. Софiївська Борщагiвка, ТЦ Європарк, вул. Соборна, буд. 140А",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Софіївська Борщагівка",
+        "cod": "7644",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.4017944511263,
+            30.3239068727413
+        ],
+        "name": "м. Київ, с. Софіївська Борщагiвка, ЖК Софія Резіденс, пр. Мартинова, буд. 2",
+        "tel": "063-065-53-83",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.39937028949802,
+            30.392682601565795
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3992013,30.3928966,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cbfa5834b9c9:0x5116972b1b32d621!8m2!3d50.3992013!4d30.3928966!16s%2Fg%2F11zy00skzk?entry=ttu&g_ep=EgoyMDI2MTAxOC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Софіївська Борщагівка",
+        "cod": "7604",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.4017944511263,
+            30.3239068727413
+        ],
+        "name": "м. Київ, с. Софіївська Борщагівка, ЖК Софія, вул. Івана Франка, буд. 6",
+        "tel": "066-277-60-16",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.40008359513864,
+            30.373450641521668
+        ],
+        "urlCoodinates": "https://www.google.com/maps/search/%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B7%D0%BE%D0%BE+%D1%81%D0%BE%D1%84%D1%96%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%B1%D0%BE%D1%80%D1%89%D0%B0%D0%B3%D1%96%D0%B2%D0%BA%D0%B0/@50.3999633,30.3715826,17z?entry=ttu&g_ep=EgoyMDI1MDIyNi4xIKXMDSoJLDEwMjExNDU1SAFQAw%3D%3D"
+    },
+    {
+        "city": "Гостомель",
+        "cod": "7642",
+        "zoomCity": 13,
+        "cityCoordinates": [
+            50.57664,
+            30.2408945
+        ],
+        "name": "м. Київ, смт. Гостомель, Новус, вул. Гостомельське шосе, буд. 26",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Козин",
+        "cod": "7596",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.227690544241916,
+            30.654257598799738
+        ],
+        "name": "м. Київ, смт. Козин, вул. Партизанська, буд. 15",
+        "tel": "099-416-64-98",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.23120805285628,
+            30.64939713531447
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.231676,30.6488723,16.83z/data=!4m6!3m5!1s0x40d4bf88c14c6f31:0xa698a3fe1471618d!8m2!3d50.2311977!4d30.6493965!16s%2Fg%2F11vxkb3j55?entry=ttu"
+    },
+    {
+        "city": "Чабани",
+        "cod": "7572",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.338773492644634,
+            30.422157257410678
+        ],
+        "name": "м. Київ, смт. Чабани, вул. Покровська, буд. 26",
+        "tel": "075-408-81-65",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.340504761795174,
+            30.424721711262986
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3413208,30.4180376,14z/data=!4m6!3m5!1s0x40d4c96b0fc7c999:0x9b489cc0afb0b668!8m2!3d50.340337!4d30.424829!16s%2Fg%2F11vqhprw7p?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7576",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Академ Сіті, пр. Академіка Палладіна, буд. 16",
+        "tel": "075-249-98-62",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.45921596587165,
+            30.35749704632301
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4593636,30.3558632,16z/data=!4m6!3m5!1s0x40d4cd1a4a88ff6f:0x1e8b00fa4dbff0c4!8m2!3d50.4592065!4d30.3575047!16s%2Fg%2F11y3kjg8hl?entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7629",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Аладдін, вул. Гришка Михайла, буд. 5",
+        "tel": "075-928-64-31",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.39601534464557,
+            30.6319251034786
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3960068,30.6319276,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c5e2a961da1d:0x84cead197ed327f4!8m2!3d50.3960068!4d30.6319276!16s%2Fg%2F11z1vv94gq?entry=ttu&g_ep=EgoyMDI2MDMwMi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "3020",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Аркадія, вул. Борщагівська, буд. 154А",
+        "tel": "075-274-11-15",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.44478050257781,
+            30.443484858895513
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4447694,30.4434862,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c5b097d299eb:0xf480d70102033472!8m2!3d50.4447694!4d30.4434862!16s%2Fg%2F11h0mbfzz?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "3022",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Аркадія, вул. Дніпровська Набережна, буд. 33",
+        "tel": "075-471-39-17",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.39874407618687,
+            30.616698294477448
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3987351,30.616705,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c5b0bdede111:0x9de576d2a304c84f!8m2!3d50.3987351!4d30.616705!16s%2Fg%2F11cn5pq602?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7385",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ ГудЛайф, вул. Іоанна Павла ІІ, буд. 5А",
+        "tel": "075-468-36-12",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.4214528399352,
+            30.530315412087624
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4216091,30.5294482,17z/data=!4m6!3m5!1s0x40d4cf1af632ffa9:0x4e2acfe38c07cf20!8m2!3d50.4214438!4d30.5303177!16s%2Fg%2F11h2fmyld_?entry=ttu&g_ep=EgoyMDI1MDcyMy4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "7482",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Дарниця, пр. Соборності, буд. 2/1А",
+        "tel": "066-581-72-67",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.44251360903806,
+            30.624137588004213
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4424939,30.6240698,15z/data=!4m6!3m5!1s0x40d4c57aec3891b3:0x5af99730daaa4045!8m2!3d50.4424939!4d30.6240698!16s%2Fg%2F11l2cwj7rz?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "5239",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Дрім, пр. Оболонський, буд. 21/Б",
+        "tel": "093-485-21-75",
+        "time": "10:00-21:30",
+        "coordinates": [
+            50.518954300698006,
+            30.4985435
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5189596,30.4985309,18.25z/data=!4m14!1m7!3m6!1s0x40d4d2401f771a55:0xacec0fe240fd341c!2z0JfQvtC-0LzQsNGA0LrQtdGCIE1hc3Rlclpvbw!8m2!3d50.5189462!4d30.4985435!16s%2Fg%2F11cnwnrj9b!3m5!1s0x40d4d2401f771a55:0xacec0fe240fd341c!8m2!3d50.5189462!4d30.4985435!16s%2Fg%2F11cnwnrj9b?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7481",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Комод, вул. Митрополита Андрія Шептицького, буд. 4А",
+        "tel": "066-710-90-82",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.45348121970457,
+            30.598286752761265
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD+MasterZoo/@50.4534714,30.5982834,15z/data=!4m6!3m5!1s0x40d4cf220cdc3b2d:0x42e4fe0c7af20daa!8m2!3d50.4534714!4d30.5982834!16s%2Fg%2F11l2cwr090?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "6137",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Лавіна Мол, вул. Берковецька, буд. 6Д",
+        "tel": "075-138-90-95",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.49616619242948,
+            30.35967955052852
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4961626,30.359677,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cd2c6e9d1dc5:0x4f0606c0703d9e1f!8m2!3d50.4961626!4d30.359677!16s%2Fg%2F11c30tr_2t?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "5839",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ НьюВей, вул. Архітектора Вербицького, буд. 1",
+        "tel": "099-737-89-44",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.41513850037037,
+            30.65041647055224
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4151291,30.6504158,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c5029250819b:0xb2be2f7e82ba0dff!8m2!3d50.4151291!4d30.6504158!16s%2Fg%2F11bzty0vjh?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "1356",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Океан Плаза, вул. Антоновича, буд. 176",
+        "tel": "050-732-01-85",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.41163554642507,
+            30.522710052761262
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.411627,30.5227067,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cf39606f2929:0x4cd10067b81f9af3!8m2!3d50.411627!4d30.5227067!16s%2Fg%2F11bztg6xc6?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7640",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Піраміда, вул. Мишуги Олександра, буд. 4",
+        "tel": "ще немає",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.39788959020671,
+            30.638273145881058
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3978839,30.6382706,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c5480e9f2443:0xf7b8f6c5e682b13e!8m2!3d50.3978839!4d30.6382706!16s%2Fg%2F11ntk4xtlg?entry=ttu&g_ep=EgoyMDI2MDgxOS4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Київ",
+        "cod": "5377",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Район, вул. Лаврухіна, буд. 4",
+        "tel": "050-382-01-61",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.516668905242575,
+            30.601612675578217
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5166573,30.6016134,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4d105d578c833:0xc6054d5a9293ad22!8m2!3d50.5166573!4d30.6016134!16s%2Fg%2F11c51xvw1s?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7493",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Регіна, вул. Булаховського, буд. 3А",
+        "tel": "099-810-29-23",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.46915858964809,
+            30.33614712392522
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4691492,30.3361545,15z/data=!4m6!3m5!1s0x40d4cd7fc21382f7:0x1f6c8db6b07e3c87!8m2!3d50.4691492!4d30.3361545!16s%2Fg%2F11vbjd146l?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7443",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Республіка, вул. Кільцева дорога, буд. 1, Паркінг №7 (2 поверх)",
+        "tel": "050-549-11-85",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.37301127472222,
+            30.444386441060153
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.3729993,30.4443851,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cb8836dc6135:0xfcce6b1ef7ace635!8m2!3d50.3729993!4d30.4443851!16s%2Fg%2F11pcvdfh1j?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7417",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Ретровіль, пр. Європейського Союзу, буд. 47",
+        "tel": "075-446-98-99",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.50294214192337,
+            30.419569417783084
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5029302,30.4195721,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4cde8671c4905:0x7a0bb12691a04a1a!8m2!3d50.5029302!4d30.4195721!16s%2Fg%2F11j6r18wvb?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7397",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ РіверМол, вул. Дніпровська Набережна, буд. 12",
+        "tel": "050-591-98-82",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.40525575592366,
+            30.6121002588955
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4052502,30.6121016,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4c517e0a374a1:0x6b4ae73431b0b4ab!8m2!3d50.4052502!4d30.6121016!16s%2Fg%2F11hzsm6jqw?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7529",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Росток, вул. Гарматна, буд. 26/2",
+        "tel": "075-385-27-82",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.447157859012016,
+            30.431670488343244
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4471506,30.4316725,15z/data=!4m6!3m5!1s0x40d4cdfc3b6cb021:0x8fac59fe7c8d560!8m2!3d50.4471506!4d30.4316725!16s%2Fg%2F11y1pbb4jj?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7400",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ СкайМол, пр. Романа Шухевича, буд. 2т",
+        "tel": "093-437-28-39",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.49427171890597,
+            30.561117047238753
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4942666,30.5611204,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4d1ff493285fd:0x24d550475d9755e2!8m2!3d50.4942666!4d30.5611204!16s%2Fg%2F11h_5lzhcg?authuser=1https://www.google.com/maps?cid=2654115822847874530&authuser=1&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7516",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Смарт Плаза, пр. Оболонський, буд. 19",
+        "tel": "099-698-81-44",
+        "time": "10:00-22:00",
+        "coordinates": [
+            50.512980212975194,
+            30.497271017791
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5129687,30.4972737,15z/data=!4m6!3m5!1s0x40d4d338ee1e30df:0xcfbf01d621d4b16b!8m2!3d50.5129687!4d30.4972737!16s%2Fg%2F11l27lh3js?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7436",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, ТЦ Хіт Мол, пр. Берестейський, буд. 134",
+        "tel": "095-349-23-13",
+        "time": "09:00-21:00",
+        "coordinates": [
+            50.45655055757182,
+            30.36331838220906
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD+MasterZoo+(%D0%9F%D1%80%D0%B0%D1%86%D1%8E%D1%94%D0%BC%D0%BE!)/@50.4566103,30.363241,21z/data=!4m6!3m5!1s0x40d4cd936c85b773:0x3f42582df63c9613!8m2!3d50.4565433!4d30.3633157!16s%2Fg%2F11n_xrvmwn?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Київ",
+        "cod": "7474",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.4504212701224,
+            30.523708236377523
+        ],
+        "name": "м. Київ, Фора, вул. Гетьмана Полуботка, буд. 9Г",
+        "tel": "075-313-07-45",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.45604792204581,
+            30.61484116054288
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.4562315,30.6149592,15z/data=!4m6!3m5!1s0x40d4cf6bd9ec2ff3:0x178acc8945483687!8m2!3d50.4562315!4d30.6149592!16s%2Fg%2F11vb8bf1ks?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Кременчук",
+        "cod": "7549",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.06558145642536,
+            33.41053145578038
+        ],
+        "name": "м. Кременчук, вул Європейська, 66/13",
+        "tel": "050-809-58-31",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.08336680128411,
+            33.42567836012384
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.0834197,33.4256831,21z/data=!4m6!3m5!1s0x40d7536978edc44d:0x88bcc34506e6a4eb!8m2!3d49.0833567!4d33.4257025!16s%2Fg%2F11l780vttw?entry=ttu"
+    },
+    {
+        "city": "Кременчук",
+        "cod": "7524",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.06558145642536,
+            33.41053145578038
+        ],
+        "name": "м. Кременчук, вул. Соборна, буд. 13/39",
+        "tel": "066-894-50-38",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.06816454369416,
+            33.41454401163349
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.0682179,33.4145219,21z/data=!4m6!3m5!1s0x40d7532b30d71187:0x525451bb5506691e!8m2!3d49.068154!4d33.414542!16s%2Fg%2F11vdkk8ffc?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Кременчук",
+        "cod": "7581",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.06558145642536,
+            33.41053145578038
+        ],
+        "name": "м. Кременчук, пр. Свободи, буд. 69-А",
+        "tel": "066-092-41-63",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.09695870881014,
+            33.43100434099155
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.0970147,33.4310278,21z/data=!4m6!3m5!1s0x40d753ab9ca60657:0x8fb10a56d5a61483!8m2!3d49.0982693!4d33.4318774!16s%2Fg%2F11lds41rzz?entry=ttu"
+    },
+    {
+        "city": "Кривий Ріг",
+        "cod": "7551",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            47.91088649802502,
+            33.39157565886477
+        ],
+        "name": "м. Кривий Ріг, вул. Калнишевського Петра, буд. 12, прим. 57",
+        "tel": "066-563-72-97",
+        "time": "10:00-20:00",
+        "coordinates": [
+            47.912844538266974,
+            33.33878287219578
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@47.9128947,33.3387721,21z/data=!4m6!3m5!1s0x40dadfd736a4c969:0x8c1c2829187a0d83!8m2!3d47.9128334!4d33.3387829!16s%2Fg%2F11l5h93n33?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Кривий Ріг",
+        "cod": "7455",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            47.91088649802502,
+            33.39157565886477
+        ],
+        "name": "м. Кривий Ріг, пр. Університетський, буд. 55",
+        "tel": "066-642-24-40",
+        "time": "10:00-20:00",
+        "coordinates": [
+            47.90897791186035,
+            33.41095111152321
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@47.9089925,33.4109511,21z/data=!4m6!3m5!1s0x40db219c13ada33b:0x28a3be327fbe1640!8m2!3d47.908972!4d33.4109542!16s%2Fg%2F11rq2fmc_6?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Кривий Ріг",
+        "cod": "7577",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            47.91088649802502,
+            33.39157565886477
+        ],
+        "name": "м. Кривий Ріг, ТЦ Вікторі Плаза, пр. Центральний, буд. 37",
+        "tel": "075-434-62-96",
+        "time": "10:00-20:00",
+        "coordinates": [
+            47.90458954574509,
+            33.35749733769441
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@47.9039877,33.3554545,15.71z/data=!4m6!3m5!1s0x40dadff967360b3b:0x17d6d93ade7b9b3a!8m2!3d47.9045814!4d33.3574976!16s%2Fg%2F11vyrxbpt4?entry=ttu"
+    },
+    {
+        "city": "Кривий Ріг",
+        "cod": "3010",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            47.91088649802502,
+            33.39157565886477
+        ],
+        "name": "м. Кривий Ріг, ТЦ Ліберті, пр. Поштовий, буд. 35б",
+        "tel": "075-390-92-10",
+        "time": "10:00-20:00",
+        "coordinates": [
+            47.90595284438886,
+            33.342872929199345
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@47.9059203,33.3429051,21z/data=!4m6!3m5!1s0x40dad8b2c9b7cb25:0xabba3f2544be6b34!8m2!3d47.9059393!4d33.3428723!16s%2Fg%2F11cn186x4y?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Кривий Ріг",
+        "cod": "7381",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            47.91088649802502,
+            33.39157565886477
+        ],
+        "name": "м. Кривий Ріг, ТЦ Проспект, пр. 200-річчя Кривого Рогу, буд. 24",
+        "tel": "075-467-71-16",
+        "time": "09:00-20:00",
+        "coordinates": [
+            47.96330222092146,
+            33.434713369146124
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@47.9633523,33.4347073,21z/data=!4m6!3m5!1s0x40dadf867d0bad77:0x9dff37ae33fe646a!8m2!3d47.9632971!4d33.4347154!16s%2Fg%2F11gxdsdft4?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Кривий Ріг",
+        "cod": "4899",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            47.91088649802502,
+            33.39157565886477
+        ],
+        "name": "м. Кривий Ріг, ТЦ Сонячна Галерея, майдан О. Химиченка, буд. 1",
+        "tel": "050-805-19-02",
+        "time": "10:00-21:00",
+        "coordinates": [
+            47.94636550473936,
+            33.44087310882266
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@47.9463536,33.4408778,17z/data=!3m1!4b1!4m6!3m5!1s0x40db20122221d107:0xce380e728d6db575!8m2!3d47.9463536!4d33.4408778!16s%2Fg%2F11byx7ql6b?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Кропивницький",
+        "cod": "7586",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.50741127859743,
+            32.26420122622444
+        ],
+        "name": "м. Кропивницький, вул. Велика Перспективна, буд. 38/33",
+        "tel": "075-329-09-15",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.51081700672505,
+            32.2674013411553
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.5105934,32.2654459,17.71z/data=!4m10!1m2!2m1!1z0LzQsNGB0YLQtdGA0LfQvtC-INC60YDQvtC_0LjQstC90LjRhtGM0LrQuNC5!3m6!1s0x40d0432371bbee3f:0x92ed486d4e10a492!8m2!3d48.5108069!4d32.2674016!15sCi3QvNCw0YHRgtC10YDQt9C-0L4g0LrRgNC-0L_QuNCy0L3QuNGG0YzQutC40LkiA4gBAVovIi3QvNCw0YHRgtC10YDQt9C-0L4g0LrRgNC-0L_QuNCy0L3QuNGG0YzQutC40LmSARBwZXRfc3VwcGx5X3N0b3Jl4AEA!16s%2Fg%2F11y49_85hv?entry=ttu"
+    },
+    {
+        "city": "Кропивницький",
+        "cod": "7557",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.50741127859743,
+            32.26420122622444
+        ],
+        "name": "м. Кропивницький, вул. Євгена Тельнова, буд. 11Б",
+        "tel": "066-925-57-23",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.503874835808254,
+            32.225215491849085
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.5033575,32.2252393,18.21z/data=!4m6!3m5!1s0x40d0437ac21e814b:0x1f5df096d6fc2705!8m2!3d48.503863!4d32.2252149!16s%2Fg%2F11vkp63q4t?entry=ttu"
+    },
+    {
+        "city": "Луцьк",
+        "cod": "7464",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.7520619313937,
+            25.33061823812966
+        ],
+        "name": "м. Луцьк, пр. Волі, буд. 12",
+        "tel": "099-429-58-27",
+        "time": "10:00-19:30",
+        "coordinates": [
+            50.74595037598716,
+            25.332865934021967
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.7459179,25.3329008,21z/data=!4m6!3m5!1s0x4725991582e3c523:0xab445436028e66e!8m2!3d50.7459409!4d25.3328604!16s%2Fg%2F11vdtz1qw8?entry=ttu"
+    },
+    {
+        "city": "Луцьк",
+        "cod": "7468",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.7520619313937,
+            25.33061823812966
+        ],
+        "name": "м. Луцьк, пр. Грушевського, буд. 31",
+        "tel": "066-183-70-02",
+        "time": "9:00-19:00",
+        "coordinates": [
+            50.75785778096484,
+            25.348756170434648
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.757928,25.3487173,21z/data=!4m6!3m5!1s0x4725978f60ebf767:0x53a25472e9004a5!8m2!3d50.757856!4d25.3487555!16s%2Fg%2F11l2npsly2?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Луцьк",
+        "cod": "7627",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.7520619313937,
+            25.33061823812966
+        ],
+        "name": "м. Луцьк, ТЦ Порт Сіті, пр. Соборності, буд. 43",
+        "tel": "050-327-67-93",
+        "time": "9:00-21:00",
+        "coordinates": [
+            50.75560258143329,
+            25.35824663753234
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.7555967,25.3582538,17z/data=!3m1!4b1!4m6!3m5!1s0x472597d0cab0172b:0xa2b12cf6174169fc!8m2!3d50.7555967!4d25.3582538!16s%2Fg%2F11m_76_h9d?entry=ttu&g_ep=EgoyMDI2MDEyNy4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Львів",
+        "cod": "7546",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, БЦ Вікінг, вул. Зелена, буд. 151",
+        "tel": "050-529-31-57",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.80977420397054,
+            24.0616205155574
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.8095388,24.0615776,15z/data=!4m6!3m5!1s0x473ae97f25ec0031:0x1684e154abf8ed28!8m2!3d49.8095388!4d24.0615776!16s%2Fg%2F11vby6h1tq?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Львів",
+        "cod": "7649",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Антонича, буд. 20",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7651",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Бр. Міхновських, буд. 23",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7676",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Володимира Великого, буд. 10В",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7660",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Довженка, буд. 5",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7645",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Дорошенка Петра, буд. 10-12",
+        "tel": "ще немає",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.83990342330805,
+            24.026012371064702
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%9F%D0%B5%D1%82%D1%80%D0%B0+%D0%94%D0%BE%D1%80%D0%BE%D1%88%D0%B5%D0%BD%D0%BA%D0%B0,+%D0%9B%D1%8C%D0%B2%D1%96%D0%B2,+%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,+79000/@49.8381546,24.0209072,17z/data=!3m1!4b1!4m6!3m5!1s0x473add703ac04a27:0x54b2fa0c1f55c7a0!8m2!3d49.8381512!4d24.0234821!16s%2Fg%2F120vnbc6?entry=ttu&g_ep=EgoyMDI2MTAxOC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Львів",
+        "cod": "7679",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Київська, буд. 6",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7657",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Коновальця, буд. 50",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7671",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Кульпарківська, буд. 170",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7661",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Кульпарківська, буд. 230",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7670",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Малоголосківська, буд. 8Е",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7662",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Миколайчука, буд. 22",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7663",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Освицька, буд. 1",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7652",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Пасічна, буд. 171",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7669",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Роксоляни, буд.43 Б",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7680",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Рудненська, буд. 8Ж",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7674",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Сахарова, буд. 58",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7666",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Скорини, буд. 44",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7659",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Степана Бандери, буд. 49",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7668",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Стрийська, буд. 113Д",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7673",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Тернопільска, буд. 21Є",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7654",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Угорська, буд. 14Д",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7677",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Шевченка, буд. 111А",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7675",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Шевченка, буд. 17",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7678",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Шевченка, буд. 360-362",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7655",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, вул. Шевченка, буд. 60",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7565",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ЖК Парус, вул. Кульпарківська, буд. 93, корп. 2",
+        "tel": "075-241-98-44",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.822400288223314,
+            23.992510499998875
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.822293,23.9925105,17z/data=!3m1!4b1!4m6!3m5!1s0x473ae7dad2b5a691:0xfd975b86c37d74b!8m2!3d49.822293!4d23.9925105!16s%2Fg%2F11vrdp2hnt?entry=ttu"
+    },
+    {
+        "city": "Львів",
+        "cod": "7562",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ЖК Тіфані Апартментс, вул. Пасічна, буд. 84-1, корп. 1",
+        "tel": "075-197-29-34",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.82340929446811,
+            24.07471195773677
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.8232674,24.0746905,17z/data=!4m14!1m7!3m6!1s0x473ac3df870c4183:0x3d32acf10cd61291!2z0JfQvtC-0LzQsNGA0LrQtdGCIE1hc3Rlclpvbw!8m2!3d49.8232674!4d24.0746905!16s%2Fg%2F11vs2bvsfr!3m5!1s0x473ac3df870c4183:0x3d32acf10cd61291!8m2!3d49.8232674!4d24.0746905!16s%2Fg%2F11vs2bvsfr?entry=ttu"
+    },
+    {
+        "city": "Брюховичі",
+        "cod": "7656",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            49.9037875,
+            23.9537705
+        ],
+        "name": "м. Львів, с. Брюховичі, вул. Івасюка, буд. 1",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Лапаївка",
+        "cod": "7665",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            49.8124165,
+            23.9049645
+        ],
+        "name": "м. Львів, с. Лапаївка, вул. Геофізиків, буд. 19",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Лисиничі",
+        "cod": "7664",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            49.837333,
+            24.121346
+        ],
+        "name": "м. Львів, с. Лисиничі, вул. Шухевича, буд. 5",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Сокільники",
+        "cod": "7667",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            49.775153,
+            23.978995
+        ],
+        "name": "м. Львів, с. Сокільники, вул. Героїв Майдану, буд. 17В",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Сокільники",
+        "cod": "7653",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            49.775153,
+            23.978995
+        ],
+        "name": "м. Львів, с. Сокільники, вул. Трускавецька, буд. 131",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Львів",
+        "cod": "7473",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ТЦ Арсен, вул. Міцкевича, буд. 5",
+        "tel": "099-082-09-73",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.839368561264166,
+            24.02895806845261
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.8388842,24.0290439,15z/data=!4m6!3m5!1s0x473add35f1dcee93:0x96274434f5dd332b!8m2!3d49.8388842!4d24.0290439!16s%2Fg%2F11vb8bwgth?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Львів",
+        "cod": "5994",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ТЦ Вікторія Гарденс, вул. Кульпарківська, буд. 226/А",
+        "tel": "075-391-25-15",
+        "time": "10:00-22:00",
+        "coordinates": [
+            49.80700431002248,
+            23.97728428465618
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.806987,23.9773272,17z/data=!3m1!4b1!4m6!3m5!1s0x473ae709f0970b7b:0xa7149747b9b8df6e!8m2!3d49.806987!4d23.9773272!16s%2Fg%2F11csb0nyjy?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Львів",
+        "cod": "7387",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ТЦ Нью Поінт, пр. В'ячеслава Чорновола, буд. 16і",
+        "tel": "075-293-18-44",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.85559645133739,
+            24.023107028866765
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.8554339,24.0230963,17z/data=!3m1!4b1!4m6!3m5!1s0x473add9a853dbb83:0xa4123580bfe978a4!8m2!3d49.8554339!4d24.0230963!16s%2Fg%2F11h2h778k4?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Львів",
+        "cod": "7543",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ТЦ Содова, вул. Садова, 2а",
+        "tel": "075-425-14-30",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.823217278313926,
+            23.981153683378732
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.8228712,23.9825699,15z/data=!4m6!3m5!1s0x473ae720d164c359:0x51587e92c0d6a76a!8m2!3d49.8228108!4d23.9812433!16s%2Fg%2F11l2zsf0v6?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Львів",
+        "cod": "7393",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ТЦ Спартак, вул. Гетьмана Івана Мазепи, буд. 1Б",
+        "tel": "095-803-74-35",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.87038677161434,
+            24.023268542258666
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.8702381,24.02329,17z/data=!3m1!4b1!4m6!3m5!1s0x473add97693faa21:0xf8bd174b227f32c1!8m2!3d49.8702381!4d24.02329!16s%2Fg%2F11fk8cwtzw?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Львів",
+        "cod": "7459",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ТЦ Фабрік, вул. Стрийська, буд. 45",
+        "tel": "075-235-34-46",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.804810460008625,
+            24.019384732032965
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.805936,24.0215987,15z/data=!4m6!3m5!1s0x473ae714766ae85b:0x284e065e3365d724!8m2!3d49.805936!4d24.0215987!16s%2Fg%2F11vdtldklj?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Львів",
+        "cod": "5671",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.841458,
+            24.027959
+        ],
+        "name": "м. Львів, ТЦ Форум, вул. Під Дубом, буд. 7Б",
+        "tel": "075-462-97-54",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.8499552874197,
+            24.020531040752303
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.8497211,24.0205951,17z/data=!3m1!4b1!4m6!3m5!1s0x473add0a524a99a5:0x14176fde71b21633!8m2!3d49.8497211!4d24.0205951!16s%2Fg%2F11cn16461f?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Миколаїв",
+        "cod": "7591",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            46.975033,
+            31.994583
+        ],
+        "name": "м. Миколаїв, ТЦ Сіті Центр, пр. Центральний, буд. 98",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Мукачево",
+        "cod": "7496",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            48.44924166322693,
+            22.71224701831365
+        ],
+        "name": "м. Мукачево, вул. Росвигівська, буд. 7а",
+        "tel": "066-531-01-59",
+        "time": "10:00-19:00",
+        "coordinates": [
+            48.452521323297546,
+            22.710688837122046
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4525229,22.7106942,21z/data=!4m6!3m5!1s0x4739ab4a4fe23161:0xd9da59345057fc93!8m2!3d48.4525169!4d22.7106897!16s%2Fg%2F11vb8br1r0?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Мукачево",
+        "cod": "7478",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            48.44924166322693,
+            22.71224701831365
+        ],
+        "name": "м. Мукачево, площа Миру, буд. 26",
+        "tel": "075-343-08-90",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.44028479062427,
+            22.721717924908617
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.4403237,22.7216267,21z/data=!4m6!3m5!1s0x4739abce6f49e631:0x8e9bb70878b06a69!8m2!3d48.4402759!4d22.7217187!16s%2Fg%2F11vdkknv7x?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7544",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, вул. Академіка Корольова, буд. 29/29а, прим. 1",
+        "tel": "095-691-33-32",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.40271436517821,
+            30.723170314321642
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.4025516,30.7236853,15z/data=!4m6!3m5!1s0x40c633fcf71e7db5:0x72876c6fa02e4745!8m2!3d46.4019079!4d30.7231437!16s%2Fg%2F11vbtm5ggw?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7609",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, вул. Академіка Філатова, буд. 29",
+        "tel": "075-490-27-35",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.43684646179063,
+            30.716040987822957
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.4366727,30.7160088,578m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40c63347ff346779:0x86b71d342f52f682!8m2!3d46.4366727!4d30.7160088!16s%2Fg%2F11xfdhs78j?entry=ttu&g_ep=EgoyMDI1MDUwNS4wIKXMDSoJLDEwMjExNDU1SAFQAw%3D%3D"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7528",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, вул. Асташкіна, буд. 29, корп.1, прим. 104-Н",
+        "tel": "066-843-97-98",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.47930987997678,
+            30.722784331668002
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.4786745,30.7226985,15z/data=!4m6!3m5!1s0x40c631a1ca8c593f:0xdc8ea2cae1e0d686!8m2!3d46.4786745!4d30.7226985!16s%2Fg%2F11vdkkdfdp?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7608",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, вул. Грецька, буд. 45",
+        "tel": "050-238-76-58",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.48283571009672,
+            30.733490063947578
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.482699,30.7334686,577m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40c631b34b525a59:0x61358951849980ca!8m2!3d46.482699!4d30.7334686!16s%2Fg%2F11mdfj3p3f?entry=ttu&g_ep=EgoyMDI1MDUwNS4wIKXMDSoJLDEwMjExNDU1SAFQAw%3D%3D"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7431",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, вул. Європейська, буд. 22",
+        "tel": "093-400-56-23",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.482265247291615,
+            30.738227400000902
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.4821138,30.7382274,17z/data=!3m1!4b1!4m6!3m5!1s0x40c63199b1ad4167:0x59754e79ef4a553c!8m2!3d46.4821138!4d30.7382274!16s%2Fg%2F11c75k_7ct?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7542",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, вул. Канатна, буд. 32",
+        "tel": "095-693-04-96",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.47803285585084,
+            30.747562268185845
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.4773088,30.7476481,15z/data=!4m6!3m5!1s0x472b317eb85500d5:0xd0b6cd7607ebb5ae!8m2!3d46.4773088!4d30.7476481!16s%2Fg%2F11pw1xxpq_?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7588",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, вул. Лігінська, буд. 2-А",
+        "tel": "075-144-78-86",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.40075495544226,
+            30.74158013556591
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.4641897,30.7442068,17z/data=!3m1!4b1!4m6!3m5!1s0x40c631d9ce438327:0x945da028d3813504!8m2!3d46.4641897!4d30.7442068!16s%2Fg%2F11y3h79bpc?entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7559",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, вул. Маршала Говорова, буд. 10/6, корп. 3, прим. 6",
+        "tel": "066-035-01-81",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.449393536812956,
+            30.747299168173583
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.4486691,30.747385,15z/data=!4m6!3m5!1s0x40c633b167da256d:0xcd827ea1c4cdea0b!8m2!3d46.4486691!4d30.747385!16s%2Fg%2F11vlb0ngd5?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7550",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, с. Лиманка, вул. Жемчужна, ж/м \"Дружний\", буд. 5, прим. 101",
+        "tel": "075-313-49-21",
+        "time": "10:00-20:00",
+        "coordinates": [
+            46.38377716171707,
+            30.711887289238145
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.3855968,30.6883588,14.25z/data=!4m10!1m2!2m1!1z0LzQsNGB0YLQtdGA0LfQvtC-!3m6!1s0x40c7cb15d9092397:0x2455fca4378eb432!8m2!3d46.3827329!4d30.7116627!15sChLQvNCw0YHRgtC10YDQt9C-0L4iA4gBAVoUIhLQvNCw0YHRgtC10YDQt9C-0L6SAQlwZXRfc3RvcmXgAQA!16s%2Fg%2F11l5jd_b68?entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "4809",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, с. Фонтанка, ТЦ Рів'єра, вул. Південна дорога, буд. 101А",
+        "tel": "066-743-53-79",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.5645053844108,
+            30.836283368283905
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.563871,30.8363692,15z/data=!4m6!3m5!1s0x40c63bff618a6db9:0x2c58f61fd266cf8b!8m2!3d46.563871!4d30.8363692!16s%2Fg%2F11gk8qd06n?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "5729",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, ТЦ Гагарін Плаза, вул. Генуезька, буд. 5",
+        "tel": "050-432-10-66",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.43208645397217,
+            30.761720971122188
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.4318905,30.7617317,17z/data=!3m1!4b1!4m6!3m5!1s0x40c6338afad59d87:0x697aed641ae5c387!8m2!3d46.4318905!4d30.7617317!16s%2Fg%2F11cn162817?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Одеса",
+        "cod": "7427",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            46.46846288159899,
+            30.727613908767992
+        ],
+        "name": "м. Одеса, ТЦ Сіті Центр, пр. Небесної Сотні, буд. 2",
+        "tel": "048-705-77-99",
+        "time": "10:00-21:00",
+        "coordinates": [
+            46.416126268056296,
+            30.708772586557156
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@46.416056,30.7087404,17z/data=!3m1!4b1!4m6!3m5!1s0x40c6334211a77587:0x8a623f8f445a65e1!8m2!3d46.416056!4d30.7087404!16s%2Fg%2F11cn18b6h7?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Полтава",
+        "cod": "5740",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.58957952155898,
+            34.55170482991717
+        ],
+        "name": "м. Полтава, вул. Європейська, буд. 185",
+        "tel": "050-406-25-46",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.560725804189666,
+            34.52640030000233
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.5605971,34.5264003,17z/data=!4m6!3m5!1s0x40d82f186a497fe7:0x38cfe49bdbc69da7!8m2!3d49.5605901!4d34.5264003!16s%2Fg%2F11cn16mt8v?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Полтава",
+        "cod": "7460",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.58957952155898,
+            34.55170482991717
+        ],
+        "name": "м. Полтава, вул. Соборності, буд. 50",
+        "tel": "099-705-91-26",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.59568638206181,
+            34.54153456049382
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.5936006,34.5530364,14z/data=!4m6!3m5!1s0x40d825c50f33e64b:0x64a6edcf0c2de5!8m2!3d49.5946159!4d34.5416209!16s%2Fg%2F11l2n4v3qv?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Полтава",
+        "cod": "5448",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.58957952155898,
+            34.55170482991717
+        ],
+        "name": "м. Полтава, ТЦ Екватор, вул. Героїв ОУН, буд. 26",
+        "tel": "095-116-97-43",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.59628328056496,
+            34.489907942293506
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.5961894,34.4899294,17z/data=!3m1!4b1!4m6!3m5!1s0x40d82897d4280adf:0x8fddd1b41b2aa5bb!8m2!3d49.5961894!4d34.4899294!16s%2Fg%2F11cn15vngc?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Полтава",
+        "cod": "7422",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.58957952155898,
+            34.55170482991717
+        ],
+        "name": "м. Полтава, ТЦ Київ, вул. Зінківська, буд. 6",
+        "tel": "095-116-96-93",
+        "time": "9:00-21:00",
+        "coordinates": [
+            49.60137699698322,
+            34.53152631346778
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.6013318,34.5315585,17z/data=!3m1!4b1!4m6!3m5!1s0x40d8260147f7f477:0xd0ec931569320453!8m2!3d49.6013318!4d34.5315585!16s%2Fg%2F11bwp1tc6b?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Полтава",
+        "cod": "5485",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.58957952155898,
+            34.55170482991717
+        ],
+        "name": "м. Полтава, ЦУМ, вул. Соборності, буд. 28/13",
+        "tel": "066-945-53-07",
+        "time": "Пн-Сб (10:00 - 20:00), Нд (10:00 - 19:00)",
+        "coordinates": [
+            49.587493219019706,
+            34.55678100000094
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.5873715,34.556781,17z/data=!3m1!4b1!4m6!3m5!1s0x40d82f5f8730ca93:0xb4c23528d41676b4!8m2!3d49.5873715!4d34.556781!16s%2Fg%2F11cn16htwl?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Прилуки",
+        "cod": "7641",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.58896410050952,
+            32.39040517817226
+        ],
+        "name": "м. Прилуки, ТЦ Сіті Центр, вул. Київська, буд. 138",
+        "tel": "097-055-40-49",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.59626947060488,
+            32.37539268707665
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.6026197,32.3236246,13z/data=!4m10!1m2!2m1!1z0J_RgNC40LvRg9C60Lgg0LzQsNGB0YLQtdGA0LfQvtC-!3m6!1s0x40d593610865c107:0x770ba531f274a2f3!8m2!3d50.5962609!4d32.3753912!15sCiHQn9GA0LjQu9GD0LrQuCDQvNCw0YHRgtC10YDQt9C-0L4iA4gBAZIBCXBldF9zdG9yZeABAA!16s%2Fg%2F11zzpr5bml?entry=ttu&g_ep=EgoyMDI2MTAxOC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Рівне",
+        "cod": "7639",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.61901924111597,
+            26.251898541919175
+        ],
+        "name": "м. Рівне, вул. Київська, буд. 10",
+        "tel": "095-369-54-06",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.616082612834205,
+            26.27535843476254
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.6160751,26.2753616,17z/data=!3m1!4b1!4m6!3m5!1s0x472f13c8ee03b41b:0x454b0cb0e631c862!8m2!3d50.6160751!4d26.2753616!16s%2Fg%2F11zgm362n3?entry=ttu&g_ep=EgoyMDI2MDcyMC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Рівне",
+        "cod": "7690",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.61901924111597,
+            26.251898541919175
+        ],
+        "name": "м. Рівне, вул. Київська, буд. 44",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Рівне",
+        "cod": "7691",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.61901924111597,
+            26.251898541919175
+        ],
+        "name": "м. Рівне, вул. Корольова, буд. 9",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Рівне",
+        "cod": "7500",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.61901924111597,
+            26.251898541919175
+        ],
+        "name": "м. Рівне, Новус, вул. Василя Червонія, буд. 26",
+        "tel": "066-516-09-29",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.63282729509471,
+            26.27769205790774
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.6328662,26.2777162,21z/data=!4m6!3m5!1s0x472f15641f7c87b3:0x9f276a84b3666b49!8m2!3d50.6328208!4d26.2776941!16s%2Fg%2F11l2cwl2h4?entry=ttu"
+    },
+    {
+        "city": "Рівне",
+        "cod": "7511",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.61901924111597,
+            26.251898541919175
+        ],
+        "name": "м. Рівне, пр. Миру, буд. 15",
+        "tel": "066-371-65-13",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.62466316736053,
+            26.24764939469836
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.6246017,26.2476407,21z/data=!4m6!3m5!1s0x472f6dd191466ba5:0x38aedce35265c8e!8m2!3d50.6246552!4d26.2476541!16s%2Fg%2F11vdkktlcr?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Рівне",
+        "cod": "7495",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.61901924111597,
+            26.251898541919175
+        ],
+        "name": "м. Рівне, ТЦ Хеппі Молл, вул. Бачинського, буд. 5",
+        "tel": "068-231-36-06",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.59789103589571,
+            26.264099770572106
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.5979474,26.2641165,21z/data=!4m6!3m5!1s0x472f13f101054fc9:0x9b96d851bb813fd!8m2!3d50.5978838!4d26.2640991!16s%2Fg%2F11vdkkx3c7?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Самар",
+        "cod": "7517",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.63256885587364,
+            35.22767426031444
+        ],
+        "name": "м. Самар, вул. Гетьманська, буд. 47А",
+        "tel": "095-817-80-91",
+        "time": "9:00-20:00",
+        "coordinates": [
+            48.64161737270843,
+            35.25929338126831
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.6279246,35.2535963,11.5z/data=!4m6!3m5!1s0x40d9458f80adfbe9:0x4ebf5f3ea85198d9!8m2!3d48.6416096!4d35.2592931!16s%2Fg%2F11vb8bngb3?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Сміла",
+        "cod": "7537",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            49.22768079559992,
+            31.853786534982145
+        ],
+        "name": "м. Сміла, вул. Богдана Хмельницького, буд. 49",
+        "tel": "066-873-05-63",
+        "time": "09:00-21:00",
+        "coordinates": [
+            49.18652915255777,
+            31.892231140561105
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.1866161,31.8921145,21z/data=!4m6!3m5!1s0x40d13f23c249dcab:0xb2a46775cf8263ed!8m2!3d49.1865226!4d31.89223!16s%2Fg%2F11vdqmltr6?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Суми",
+        "cod": "7569",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.908038481116186,
+            34.79432157842044
+        ],
+        "name": "м. Суми, вул. Героїв Крут, буд. 60/4",
+        "tel": "099-495-46-40",
+        "time": "9:00-20:00",
+        "coordinates": [
+            50.90879672057201,
+            34.84181795565963
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.9086648,34.8418716,17z/data=!3m1!4b1!4m6!3m5!1s0x4129031b7698c5d5:0xa18281e0bec5675b!8m2!3d50.9086648!4d34.8418716!16s%2Fg%2F11ld8q2sdd?entry=ttu"
+    },
+    {
+        "city": "Суми",
+        "cod": "1862",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.908038481116186,
+            34.79432157842044
+        ],
+        "name": "м. Суми, вул. Петропавлівська, буд. 72",
+        "tel": "066-945-53-34",
+        "time": "9:00-19:00",
+        "coordinates": [
+            50.90303937484509,
+            34.79159119999585
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.9029548,34.7915912,17z/data=!3m1!4b1!4m6!3m5!1s0x4129018ddaa0aa11:0x5d47aa255491da20!8m2!3d50.9029548!4d34.7915912!16s%2Fg%2F11cn16281b?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Суми",
+        "cod": "6017",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.908038481116186,
+            34.79432157842044
+        ],
+        "name": "м. Суми, ТЦ Лавина, пр. Михайла Лушпи, буд. 4",
+        "tel": "050-989-21-34",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.90484843176225,
+            34.819597586602924
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.9047165,34.8195654,17z/data=!3m1!4b1!4m6!3m5!1s0x4129021c350889fd:0xba4bf8aaed6ab845!8m2!3d50.9047165!4d34.8195654!16s%2Fg%2F11g6bg01gx?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Суми",
+        "cod": "5420",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            50.908038481116186,
+            34.79432157842044
+        ],
+        "name": "м. Суми, ТЦ Мануфактура, вул. Харківська, буд. 2",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Тернопіль",
+        "cod": "7506",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.551161344382024,
+            25.595184861901256
+        ],
+        "name": "м. Тернопіль, бул. Шевченко Тараса, буд. 21",
+        "tel": "096-755-58-10",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.55370934070902,
+            25.595390632681287
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.5537474,25.5953772,21z/data=!4m6!3m5!1s0x47303182eec37c01:0xcab34719469b4521!8m2!3d49.5536985!4d25.5953879!16s%2Fg%2F11vdkkc9qt?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Тернопіль",
+        "cod": "7503",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.551161344382024,
+            25.595184861901256
+        ],
+        "name": "м. Тернопіль, вул. Крушельницька, буд. 35/66",
+        "tel": "066-808-44-91",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.558032937420364,
+            25.59535629807007
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.5579988,25.5952906,21z/data=!4m6!3m5!1s0x473031c8014ad9dd:0x752ea7749fbc0a34!8m2!3d49.5580235!4d25.5953565!16s%2Fg%2F11l2cx47w3?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Трускавець",
+        "cod": "7526",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            49.27626789272356,
+            23.51231543393621
+        ],
+        "name": "м. Трускавець, ТЦ Вектор, вул. Стебницька, буд. 43-А",
+        "tel": "075-279-52-29",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.28089368778768,
+            23.51720223802208
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.2808742,23.5171385,21z/data=!4m6!3m5!1s0x473a49303df80d23:0xf83b0178ea3d32f0!8m2!3d49.2808842!4d23.5172043!16s%2Fg%2F11vb8bbqpb?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Ужгород",
+        "cod": "7491",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.62082158691286,
+            22.288162634616473
+        ],
+        "name": "м. Ужгород, вул. Капушанська, буд. 150",
+        "tel": "066-318-70-92",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.61225648527704,
+            22.266862001271203
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.6122137,22.2666749,21z/data=!4m6!3m5!1s0x473919eacd536fc3:0xce4a8a04780183f7!8m2!3d48.6122507!4d22.2668595!16s%2Fg%2F11l2cwpwxp?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Ужгород",
+        "cod": "7480",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.62082158691286,
+            22.288162634616473
+        ],
+        "name": "м. Ужгород, вул. Капушанська, буд. 34",
+        "tel": "066-393-66-75",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.61833070047543,
+            22.288212238620165
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.6183615,22.2881499,21z/data=!4m6!3m5!1s0x47391944dec4f881:0xee7371e963943600!8m2!3d48.6185378!4d22.2880768!16s%2Fg%2F11vb8bb5p1?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Українка",
+        "cod": "7602",
+        "zoomCity": 14,
+        "cityCoordinates": [
+            50.15513009663779,
+            30.74522861534423
+        ],
+        "name": "м. Українка, ТЦ Обрій Трипіль, вул. Соснова, 5А",
+        "tel": "095-436-60-87",
+        "time": "10:00-21:00",
+        "coordinates": [
+            50.15513009663779,
+            30.74522861534423
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.1550098,30.7451857,17z/data=!3m1!4b1!4m6!3m5!1s0x40d4938e1cf206c1:0xade410d9df6e675a!8m2!3d50.1550098!4d30.7451857!16s%2Fg%2F11wy39bmms?entry=ttu&g_ep=EgoyMDI1MDEyMC4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Харків",
+        "cod": "2010",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, вул. Григорія Сковороди, буд. 67",
+        "tel": "057-700-24-44",
+        "time": "9:00-20:00",
+        "coordinates": [
+            50.00296879935474,
+            36.24551481343826
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.0028826,36.245547,17z/data=!3m1!4b1!4m6!3m5!1s0x4127a0c2c5f99ccb:0x5ceefde8555a5057!8m2!3d50.0028826!4d36.245547!16s%2Fg%2F11cm3xsh5j?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "1453",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, вул. Дерев'янка, буд. 17в",
+        "tel": "066-897-99-58",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.03484089849811,
+            36.24306066828486
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.0342758,36.2431465,15z/data=!4m6!3m5!1s0x4127a6cfab108109:0x3a3f55aa51d362ef!8m2!3d50.0343034!4d36.2431465!16s%2Fg%2F1pp2tyx3d?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "2009",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, вул. Сумська, буд. 108",
+        "tel": "050-446-84-16",
+        "time": "09:00-20:00",
+        "coordinates": [
+            50.01035264701771,
+            36.241404193342504
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.0103457,36.241404,539m/data=!3m2!1e3!4b1!4m6!3m5!1s0x4127a1d4d2834491:0xbced971e6517a71e!8m2!3d50.0103457!4d36.241404!16s%2Fg%2F11hsd3bls8?authuser=1&entry=ttu&g_ep=EgoyMDI1MDUxMi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Харків",
+        "cod": "6958",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, Клас, вул. 23 Серпня, буд. 33а",
+        "tel": "066-970-85-35",
+        "time": "9:00-21:00",
+        "coordinates": [
+            50.03567520580316,
+            36.21905785772093
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.0355615,36.2190364,17z/data=!3m1!4b1!4m6!3m5!1s0x4127a6b498955555:0x230e8014d9003eca!8m2!3d50.0355615!4d36.2190364!16s%2Fg%2F11hd07nr8q?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "7383",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, Клас, вул. Дудинської, буд. 1а",
+        "tel": "050-364-82-62",
+        "time": "9:00-20:30",
+        "coordinates": [
+            49.979753836068056,
+            36.17867702886734
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.9796193,36.1786663,17z/data=!3m1!4b1!4m6!3m5!1s0x4127a1e329cae999:0x33ca8f8a4135d093!8m2!3d49.9796193!4d36.1786663!16s%2Fg%2F11gxggt_zn?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "7441",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, Клас, пров. Донецький, буд. 18",
+        "tel": "050-744-36-77",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.98186092818963,
+            36.24199541547658
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.9817126,36.2419525,17z/data=!3m1!4b1!4m6!3m5!1s0x41270b1e7e7a0b27:0x1ef46ed697c62003!8m2!3d49.9817126!4d36.2419525!16s%2Fg%2F11rfblhdfw?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "7430",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, пр. Аерокосмічний, буд. 173в",
+        "tel": "099-727-67-96",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.94888333730264,
+            36.26091759788743
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.9487211,36.2609927,17z/data=!3m1!4b1!4m6!3m5!1s0x41270bca9d5daee5:0x400e5d5a3501b436!8m2!3d49.9487211!4d36.2609927!16s%2Fg%2F11ll8_mm5h?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "7523",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, пр. Свободи Людвига, буд. 39",
+        "tel": "099-717-34-79",
+        "time": "9:00-20:00",
+        "coordinates": [
+            50.0572864009881,
+            36.202837926073045
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.0632785,36.1972596,15z/data=!4m6!3m5!1s0x4127a52010c5a2a1:0x903be566ed679ff9!8m2!3d50.056397!4d36.2029818!16s%2Fg%2F11vb8bp2kj?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "7575",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, пр. Ювілейний, буд. 63Д",
+        "tel": "066-313-47-20",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.997028771918345,
+            36.351499513380816
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.9968598,36.3515317,17z/data=!3m1!4b1!4m6!3m5!1s0x41270943e9a6f2a9:0x7cea60ad1f14f53a!8m2!3d49.9968598!4d36.3515317!16s%2Fg%2F11vqm_yxkh?entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "2018",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, Природа, вул. Данилевського, буд. 16",
+        "tel": "066-74-371-83",
+        "time": "9:00-20:00",
+        "coordinates": [
+            50.01095183848184,
+            36.22816822887701
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.0108036,36.2281575,17z/data=!3m1!4b1!4m6!3m5!1s0x4127a120d087794b:0x642ef1c871d88a40!8m2!3d50.0108036!4d36.2281575!16s%2Fg%2F11yq9fjz1?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "3032",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, ринок ХТЗ, вул. Бекетова, буд. 21",
+        "tel": "066-786-58-37",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.941759061320724,
+            36.37364232887255
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.9415968,36.3736316,17z/data=!3m1!4b1!4m6!3m5!1s0x41270b854218c26b:0x1966018c716d15b6!8m2!3d49.9415968!4d36.3736316!16s%2Fg%2F11h9xtbzgz?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "7584",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, Стадіонний проїзд, буд. 9",
+        "tel": "050-432-95-66",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.96020078603754,
+            36.323071030493836
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.9601919,36.3231227,21z/data=!4m6!3m5!1s0x41270b6eab89a7c9:0xcf65eeb9698865d9!8m2!3d49.9601952!4d36.323075!16s%2Fg%2F11vwhprd03?entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "1898",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, Сумський ринок, вул. Культури, буд. 8",
+        "tel": "093-547-43-13",
+        "time": "9:00-19:00",
+        "coordinates": [
+            50.011874425038435,
+            36.2387462422537
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.0117124,36.2387677,17z/data=!3m1!4b1!4m6!3m5!1s0x4127a0d8f2cfa907:0x889f7b14485961fd!8m2!3d50.0117124!4d36.2387677!16s%2Fg%2F11cm3xtc_6?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "4914",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, ТЦ Дафі, вул. Нескорених, буд. 9",
+        "tel": "050-741-48-10",
+        "time": "10:00-20:00",
+        "coordinates": [
+            50.028298207939024,
+            36.3307946865927
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@50.0281707,36.3307625,17z/data=!3m1!4b1!4m6!3m5!1s0x4127a7b3704f1291:0x4c9604cd30df64d7!8m2!3d50.0281707!4d36.3307625!16s%2Fg%2F11hn06srlg?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "7434",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, ТЦ Нікольський, вул. Григорія Сковороди, буд. 2",
+        "tel": "075-233-06-28",
+        "time": "10:00-21:00",
+        "coordinates": [
+            49.99133449896945,
+            36.235822115476395
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.9911862,36.2357792,17z/data=!3m1!4b1!4m6!3m5!1s0x4127a1b569f9740b:0xf94645c7f179d708!8m2!3d49.9911862!4d36.2357792!16s%2Fg%2F11q24_s878?authuser=1&entry=ttu"
+    },
+    {
+        "city": "Харків",
+        "cod": "4574",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            50.00809405621779,
+            36.32990630503759
+        ],
+        "name": "м. Харків, ТЦ Україна, пр. Тракторобудівників, буд. 59/56",
+        "tel": "066-612-72-17",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.9959914846168,
+            36.339259815484866
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.9958432,36.3392169,17z/data=!3m1!4b1!4m6!3m5!1s0x41270a2680c6f6d9:0xd320877357f0a967!8m2!3d49.9958432!4d36.3392169!16s%2Fg%2F1tfpyd0r?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Хмельницький",
+        "cod": "7527",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.423080598696174,
+            26.986838118313216
+        ],
+        "name": "м. Хмельницький, вул. Зарічанська, буд. 11-А",
+        "tel": "066-697-74-85",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.434520324274,
+            26.989813329884942
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.4345393,26.9896832,21z/data=!4m6!3m5!1s0x47320783675622c5:0x83dde66481558dc3!8m2!3d49.4345127!4d26.9898086!16s%2Fg%2F11vbf4vsb3?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Хмельницький",
+        "cod": "7486",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.423080598696174,
+            26.986838118313216
+        ],
+        "name": "м. Хмельницький, вул. Січових Стрільців, буд. 2",
+        "tel": "075-301-09-29",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.44988194101243,
+            27.011310299130784
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.449934,27.0113653,21z/data=!4m14!1m7!3m6!1s0x4731e91772825019:0x5815894dea715855!2z0JfQvtC-0LzQsNGA0LrQtdGCIE1hc3Rlclpvbw!8m2!3d49.4498733!4d27.0113119!16s%2Fg%2F11vdqmcd9l!3m5!1s0x4731e91772825019:0x5815894dea715855!8m2!3d49.4498733!4d27.0113119!16s%2Fg%2F11vdqmcd9l?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Хмельницький",
+        "cod": "7558",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.423080598696174,
+            26.986838118313216
+        ],
+        "name": "м. Хмельницький, вул. Шевченка, буд. 39",
+        "tel": "066-462-63-89",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.42277357494883,
+            26.996594557680115
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.4227598,26.9965664,21z/data=!4m6!3m5!1s0x473207f01ad7bdb1:0x786578f91a4dddb3!8m2!3d49.4227365!4d26.9965731!16s%2Fg%2F11vjfnb0jt?entry=ttu"
+    },
+    {
+        "city": "Хмельницький",
+        "cod": "7471",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.423080598696174,
+            26.986838118313216
+        ],
+        "name": "м. Хмельницький, пр. Миру, буд. 72",
+        "tel": "050-972-10-61",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.43873831655971,
+            27.001524983605286
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.4387438,27.0015129,21z/data=!4m6!3m5!1s0x473207c5f95323ff:0xebb0f8b8e07f6369!8m2!3d49.4387292!4d27.0015303!16s%2Fg%2F11vbf46gl_?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Хмельницький",
+        "cod": "2423",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.423080598696174,
+            26.986838118313216
+        ],
+        "name": "м. Хмельницький, ТЦ Квартал, вул. Кам'янецька, буд. 17",
+        "tel": "050-325-19-81",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.42817450410411,
+            26.979757736673026
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.4281643,26.9797349,21z/data=!4m6!3m5!1s0x47320685d6e1504f:0x6c05792f940ccfa0!8m2!3d49.42817!4d26.9797626!16s%2Fg%2F11crzll6v6?hl=ru&entry=ttu"
+    },
+    {
+        "city": "Черкаси",
+        "cod": "7518",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.4414096884242,
+            32.06473736938969
+        ],
+        "name": "м. Черкаси, бул. Шевченка, буд. 187",
+        "tel": "095-451-71-06",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.443858935308256,
+            32.06070412252476
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.4439102,32.0606558,21z/data=!4m6!3m5!1s0x40d14baf35e0a1e9:0x8c3dff471907abdd!8m2!3d49.4438484!4d32.0607102!16s%2Fg%2F11vb8bdklc?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Черкаси",
+        "cod": "7555",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.4414096884242,
+            32.06473736938969
+        ],
+        "name": "м. Черкаси, вул. Володимира Великого, буд. 55/2",
+        "tel": "066-873-10-97",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.44013866826965,
+            32.076999429456485
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.440145,32.0769793,21z/data=!4m6!3m5!1s0x40d14b8835450add:0xc558cadbeb9b0fa7!8m2!3d49.440133!4d32.0770001!16s%2Fg%2F11l6m9r4x5?entry=ttu"
+    },
+    {
+        "city": "Черкаси",
+        "cod": "7612",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.4414096884242,
+            32.06473736938969
+        ],
+        "name": "м. Черкаси, вул. Гоголя, буд. 276",
+        "tel": "066-873-12-38",
+        "time": "9:00-20:00",
+        "coordinates": [
+            49.438028281179704,
+            32.06535713466485
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.4382342,32.0651154,17.96z/data=!4m6!3m5!1s0x40d14ba5f56d9fcb:0xc506f5e8fe3f9535!8m2!3d49.4380196!4d32.0653547!16s%2Fg%2F11xvng00qj?entry=ttu&g_ep=EgoyMDI1MDgxOS4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Черкаси",
+        "cod": "7697",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.4414096884242,
+            32.06473736938969
+        ],
+        "name": "м. Черкаси, пр. Перемоги, буд. 27",
+        "tel": "",
+        "time": "",
+        "coordinates": [],
+        "urlCoodinates": ""
+    },
+    {
+        "city": "Черкаси",
+        "cod": "7636",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            49.4414096884242,
+            32.06473736938969
+        ],
+        "name": "м. Черкаси, ТЦ Любава, бул. Шевченка, буд. 208/1",
+        "tel": "050-343-22-21",
+        "time": "10:00-20:00",
+        "coordinates": [
+            49.44528097894522,
+            32.05602131717446
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@49.4452729,32.0560204,17z/data=!3m1!4b1!4m6!3m5!1s0x40d14c823ea61759:0xcab6d1b7b99ba670!8m2!3d49.4452729!4d32.0560204!16s%2Fg%2F11cr_gdjfq?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Чернівці",
+        "cod": "7553",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.29275221614309,
+            25.935967540384993
+        ],
+        "name": "м. Чернівці, вул. Головна, буд. 26",
+        "tel": "050-087-03-55",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.29330476100035,
+            25.935952306147307
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.2933326,25.9359771,21z/data=!4m6!3m5!1s0x4734092f9e6be6ff:0x9ee71a58bb6bd5bf!8m2!3d48.2932945!4d25.935957!16s%2Fg%2F11y1pfxq21?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Чернівці",
+        "cod": "7532",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.29275221614309,
+            25.935967540384993
+        ],
+        "name": "м. Чернівці, вул. Небесної Сотні, буд. 19а",
+        "tel": "095-732-52-69",
+        "time": "10:00-20:30",
+        "coordinates": [
+            48.268079773410804,
+            25.939949500089845
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.2680023,25.9398918,21z/data=!4m6!3m5!1s0x473409ceb56e8aff:0xda4b64b56b764ca6!8m2!3d48.2680704!4d25.9399495!16s%2Fg%2F11vb8bchmy?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Чернівці",
+        "cod": "7531",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.29275221614309,
+            25.935967540384993
+        ],
+        "name": "м. Чернівці, вул. Чорноморська, буд. 4-А",
+        "tel": "095-791-29-35",
+        "time": "10:00-20:00",
+        "coordinates": [
+            48.278977026507434,
+            25.94682386466636
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.2789893,25.9468051,21z/data=!4m6!3m5!1s0x40c41ab0cba4a8f7:0x26238b15721c4e26!8m2!3d48.278966!4d25.94683!16s%2Fg%2F11cn15ss9b?hl=uk&entry=ttu"
+    },
+    {
+        "city": "Чернівці",
+        "cod": "7626",
+        "zoomCity": 12,
+        "cityCoordinates": [
+            48.29275221614309,
+            25.935967540384993
+        ],
+        "name": "м. Чернівці, ТЦ Буковина Молл, вул. Галицький шлях, буд. 11",
+        "tel": "050-494-47-66",
+        "time": "11:00-21:00",
+        "coordinates": [
+            48.32227997008076,
+            25.905418432562964
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@48.3222713,25.9054191,17z/data=!3m1!4b1!4m6!3m5!1s0x473407210f90eddf:0x6562e0812a7468d5!8m2!3d48.3222713!4d25.9054191!16s%2Fg%2F11ys29vp36?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+        "city": "Чернігів",
+        "cod": "7570",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            51.49855336327297,
+            31.287728814143396
+        ],
+        "name": "м. Чернігів, вул. Незалежності, буд. 23",
+        "tel": "063-208-89-19",
+        "time": "10:00-21:00",
+        "coordinates": [
+            51.51899018312988,
+            31.236636823313518
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@51.5189651,31.2366287,21z/data=!4m6!3m5!1s0x46d547a829875a6b:0x694ecfadfb09741e!8m2!3d51.5189785!4d31.2366328!16s%2Fg%2F11vk7c94zq?entry=ttu"
+    },
+    {
+        "city": "Чернігів",
+        "cod": "7582",
+        "zoomCity": 10,
+        "cityCoordinates": [
+            51.49855336327297,
+            31.287728814143396
+        ],
+        "name": "м. Чернігів, пр. Перемоги, буд. 89",
+        "tel": "095-924-93-98",
+        "time": "10:00-21:00",
+        "coordinates": [
+            51.49432115938221,
+            31.296092458895483
+        ],
+        "urlCoodinates": "https://www.google.com/maps/place/%D0%97%D0%BE%D0%BE%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82+MasterZoo/@51.4943758,31.2960604,21z/data=!4m6!3m5!1s0x46d5494c3b95ee29:0x53813e0f59b296df!8m2!3d51.4943078!4d31.2960938!16s%2Fg%2F11vt4sbw5c?entry=ttu"
+    }
+]
